@@ -21,6 +21,7 @@ export default function Map() {
       current_location_control_position={9}
       disable_default_ui={true}
       map_type_id="satellite"
+      
       //words="filled.count.soap"
     >
       <div slot="map" style={{ width: "100%", height: "97vh" }} />
@@ -30,7 +31,7 @@ export default function Map() {
             type="text"
             placeholder="Find your address"
             style={{ width: "300px" }}
-            autoComplete="off"
+            autoComplete="on"
           />
         </What3wordsAutosuggest>
       </div>
