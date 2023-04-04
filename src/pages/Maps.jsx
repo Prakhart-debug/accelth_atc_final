@@ -1,4 +1,5 @@
 import React from 'react'
+import '../css/maps.css'
 import { GoogleMap, LoadScript } from '@react-google-maps/api';
 
 const containerStyle = {
@@ -6,30 +7,28 @@ const containerStyle = {
   height: '700px'
 };
 
-const center = {
-  lat: -3.745,
-  lng: -38.523
-};
+// const center = {
+//   lat: -3.745,
+//   lng: -38.523
+// };
 
 function MyComponent() {
   return (
     
-    <div className=" bg-slate-200 px-48 py-10">
+    // <div className=" bg-slate-200 px-48 py-10">
     <LoadScript
       googleMapsApiKey="AIzaSyA5F6RN_yrV5QH3UzsGCET4ORHNJEwPUBA"
     >
       <GoogleMap
-        mapContainerStyle={containerStyle}
-        center={center}
-        zoom={10}
+        zoom={15}
+        center={{lat: 13.3477, lng: 74.7929}} 
+        mapContainerClassName='map-container'
       >
         { /* Child components, such as markers, info windows, etc. */ }
-        <> 
-          <h1>kkk</h1>
-         </>
+        
       </GoogleMap>
     </LoadScript>
-    </div>
+    //</div>
     
   )
 }

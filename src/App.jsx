@@ -47,7 +47,7 @@ import Scribe from './pages/Scribe';
 import NewScribe from './pages/NewScribe';
 import Diagnosis from './pages/Diagnosis';
 import HIS_Dashboard from './pages/HIS_Dashboard';
-// import Maps from './pages/Maps'; 
+import Maps from './pages/Maps'; 
 import Account from './pages/settings/Account';
 import Notifications from './pages/settings/Notifications';
 import Apps from './pages/settings/Apps';
@@ -134,7 +134,7 @@ function App() {
         <Route path="/newscribe" element={<NewScribe />} />
         <Route path="/diagnosis" element={<Diagnosis />} />
         <Route path="/his_dashboard" element={<HIS_Dashboard />} />
-        {/* <Route path="/maps" element={<Maps />} />  */}
+        <Route path="/maps" element={<Maps />} /> 
         <Route path="/settings/account" element={<Account />} />
         <Route path="/settings/notifications" element={<Notifications />} />
         <Route path="/settings/apps" element={<Apps />} />
