@@ -1,0 +1,112 @@
+ [
+    {
+      "id": 0,
+      "name": "Patricia Semklo",
+      "email": "patricia.semklo@app.com",
+      "location": "🇬🇧 London, UK",
+      "orders": "24",
+      "lastOrder": "#123567",
+      "spent": "$2,890.66",
+      "refunds": "-",
+      "fav": true
+    },
+    {
+        "id": 1,
+        "name": "Patricia Semklo",
+        "email": "patricia.semklo@app.com",
+        "location": "🇬🇧 London, UK",
+        "orders": "24",
+        "lastOrder": "#123567",
+        "spent": "$2,890.66",
+        "refunds": "-",
+        "fav": true
+      },
+      {
+        "id": 2,
+        "name": "Patricia Semklo",
+        "email": "patricia.semklo@app.com",
+        "location": "🇬🇧 London, UK",
+        "orders": "24",
+        "lastOrder": "#123567",
+        "spent": "$2,890.66",
+        "refunds": "-",
+        "fav": true
+      },
+      {
+        "id": 3,
+        "name": "Patricia Semklo",
+        "email": "patricia.semklo@app.com",
+        "location": "🇬🇧 London, UK",
+        "orders": "24",
+        "lastOrder": "#123567",
+        "spent": "$2,890.66",
+        "refunds": "-",
+        "fav": true
+      },
+      {
+        "id": 4,
+        "name": "Patricia Semklo",
+        "email": "patricia.semklo@app.com",
+        "location": "🇬🇧 London, UK",
+        "orders": "24",
+        "lastOrder": "#123567",
+        "spent": "$2,890.66",
+        "refunds": "-",
+        "fav": true
+      },
+      {
+        "id": 5,
+        "name": "Patricia Semklo",
+        "email": "patricia.semklo@app.com",
+        "location": "🇬🇧 London, UK",
+        "orders": "24",
+        "lastOrder": "#123567",
+        "spent": "$2,890.66",
+        "refunds": "-",
+        "fav": true
+      },
+      {
+        "id": 6,
+        "name": "Patricia Semklo",
+        "email": "patricia.semklo@app.com",
+        "location": "🇬🇧 London, UK",
+        "orders": "24",
+        "lastOrder": "#123567",
+        "spent": "$2,890.66",
+        "refunds": "-",
+        "fav": true
+      },
+    {
+        "id": 7,
+        "name": "Patricia Semklo",
+        "email": "patricia.semklo@app.com",
+        "location": "🇬🇧 London, UK",
+        "orders": "24",
+        "lastOrder": "#123567",
+        "spent": "$2,890.66",
+        "refunds": "-",
+        "fav": true
+      },
+      {
+        "id": 8,
+        "name": "Patricia Semklo",
+        "email": "patricia.semklo@app.com",
+        "location": "🇬🇧 London, UK",
+        "orders": "24",
+        "lastOrder": "#123567",
+        "spent": "$2,890.66",
+        "refunds": "-",
+        "fav": true
+      },
+      {
+        "id": 9,
+        "name": "Patricia Semklo",
+        "email": "patricia.semklo@app.com",
+        "location": "🇬🇧 London, UK",
+        "orders": "24",
+        "lastOrder": "#123567",
+        "spent": "$2,890.66",
+        "refunds": "-",
+        "fav": true
+      }
+  ]
