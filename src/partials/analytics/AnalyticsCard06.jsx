@@ -1,5 +1,5 @@
-import React from 'react';
-import { Link } from 'react-router-dom';
+import React from "react";
+import { Link } from "react-router-dom";
 
 function AnalyticsCard06() {
   return (
@@ -19,65 +19,97 @@ function AnalyticsCard06() {
             <ul className="space-y-1 text-sm text-slate-800 mt-3 mb-4">
               {/* Item */}
               <li className="relative px-2 py-1">
-                <div className="absolute inset-0 bg-emerald-100" aria-hidden="true" style={{width: '82%'}}></div>
+                <div
+                  className="absolute inset-0 bg-emerald-100"
+                  aria-hidden="true"
+                  style={{ width: "82%" }}
+                ></div>
                 <div className="relative flex justify-between space-x-2">
-                  <div>accelth.com/</div>
+                  <div>AirBound.com/</div>
                   <div className="font-medium">28K</div>
                 </div>
               </li>
               {/* Item */}
               <li className="relative px-2 py-1">
-                <div className="absolute inset-0 bg-emerald-100" aria-hidden="true" style={{width: '70%'}}></div>
+                <div
+                  className="absolute inset-0 bg-emerald-100"
+                  aria-hidden="true"
+                  style={{ width: "70%" }}
+                ></div>
                 <div className="relative flex justify-between space-x-2">
-                  <div>accelth.com</div>
+                  <div>AirBound.com</div>
                   <div className="font-medium">12K</div>
                 </div>
               </li>
               {/* Item */}
               <li className="relative px-2 py-1">
-                <div className="absolute inset-0 bg-emerald-100" aria-hidden="true" style={{width: '60%'}}></div>
+                <div
+                  className="absolute inset-0 bg-emerald-100"
+                  aria-hidden="true"
+                  style={{ width: "60%" }}
+                ></div>
                 <div className="relative flex justify-between space-x-2">
-                  <div>accelth.com</div>
+                  <div>AirBound.com</div>
                   <div className="font-medium">9.7K</div>
                 </div>
               </li>
               {/* Item */}
               <li className="relative px-2 py-1">
-                <div className="absolute inset-0 bg-emerald-100" aria-hidden="true" style={{width: '44%'}}></div>
+                <div
+                  className="absolute inset-0 bg-emerald-100"
+                  aria-hidden="true"
+                  style={{ width: "44%" }}
+                ></div>
                 <div className="relative flex justify-between space-x-2">
-                  <div>accelth.com</div>
+                  <div>AirBound.com</div>
                   <div className="font-medium">9.2K</div>
                 </div>
               </li>
               {/* Item */}
               <li className="relative px-2 py-1">
-                <div className="absolute inset-0 bg-emerald-100" aria-hidden="true" style={{width: '40%'}}></div>
+                <div
+                  className="absolute inset-0 bg-emerald-100"
+                  aria-hidden="true"
+                  style={{ width: "40%" }}
+                ></div>
                 <div className="relative flex justify-between space-x-2">
-                  <div>accelth.com</div>
+                  <div>AirBound.com</div>
                   <div className="font-medium">7K</div>
                 </div>
               </li>
               {/* Item */}
               <li className="relative px-2 py-1">
-                <div className="absolute inset-0 bg-emerald-100" aria-hidden="true" style={{width: '30%'}}></div>
+                <div
+                  className="absolute inset-0 bg-emerald-100"
+                  aria-hidden="true"
+                  style={{ width: "30%" }}
+                ></div>
                 <div className="relative flex justify-between space-x-2">
-                  <div>accelth.com</div>
+                  <div>AirBound.com</div>
                   <div className="font-medium">6.4K</div>
                 </div>
               </li>
               {/* Item */}
               <li className="relative px-2 py-1">
-                <div className="absolute inset-0 bg-emerald-100" aria-hidden="true" style={{width: '22%'}}></div>
+                <div
+                  className="absolute inset-0 bg-emerald-100"
+                  aria-hidden="true"
+                  style={{ width: "22%" }}
+                ></div>
                 <div className="relative flex justify-between space-x-2">
-                  <div>accelth.com</div>
+                  <div>AirBound.com</div>
                   <div className="font-medium">5.4K</div>
                 </div>
               </li>
               {/* Item */}
               <li className="relative px-2 py-1">
-                <div className="absolute inset-0 bg-emerald-100" aria-hidden="true" style={{width: '12%'}}></div>
+                <div
+                  className="absolute inset-0 bg-emerald-100"
+                  aria-hidden="true"
+                  style={{ width: "12%" }}
+                ></div>
                 <div className="relative flex justify-between space-x-2">
-                  <div>accelth.com</div>
+                  <div>AirBound.com</div>
                   <div className="font-medium">2.2K</div>
                 </div>
               </li>
@@ -85,7 +117,12 @@ function AnalyticsCard06() {
           </div>
           {/* Card footer */}
           <div className="text-center pt-4 pb-1 border-t border-slate-100">
-            <Link className="text-sm font-medium text-indigo-500 hover:text-indigo-600" to="#0">Page Report -&gt;</Link>
+            <Link
+              className="text-sm font-medium text-indigo-500 hover:text-indigo-600"
+              to="#0"
+            >
+              Page Report -&gt;
+            </Link>
           </div>
         </div>
       </div>
