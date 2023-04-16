@@ -1,7 +1,8 @@
 import React, { useState, useEffect } from 'react';
-import Invoices from './InvoicesTableItem';
+// import Invoices from './InvoicesTableItem'; 
+import Delivery from './DeliveryTableItems';
 
-function InvoicesTable({
+function DeliveryTable({
     selectedItems
 }) {
 
@@ -191,7 +192,7 @@ function InvoicesTable({
                             {
                                 list.map(invoice => {
                                     return (
-                                        <Invoices
+                                        <Delivery
                                             key={invoice.id}
                                             id={invoice.id}
                                             invoice={invoice.invoice}
@@ -216,4 +217,4 @@ function InvoicesTable({
     );
 }
 
-export default InvoicesTable;
+export default DeliveryTable;

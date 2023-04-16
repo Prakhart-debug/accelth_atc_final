@@ -5,7 +5,7 @@ import Image01 from '../../images/icon-01.svg';
 import Image02 from '../../images/icon-02.svg';
 import Image03 from '../../images/icon-03.svg';
 
-function OrdersTable({
+function MissionTable({
     selectedItems
 }) {
 
@@ -17,9 +17,11 @@ function OrdersTable({
             date: '22/01/2021',
             customer: 'Patricia Semklo',
             total: '$129.00',
-            status: 'Refunded',
+            status: 'Disptached',
             items: '1',
-            location: '🇨🇳 Shanghai, CN',
+            location: "///cosmetic.overlaid.typically",
+            weight: "Weight : 131 gm",
+            dimension: "Dimensions : 15*15 cm", 
             type: 'Subscription',
             description: 'Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.'
         },
@@ -30,9 +32,11 @@ function OrdersTable({
             date: '22/01/2021',
             customer: 'Dominik Lamakani',
             total: '$89.00',
-            status: 'Approved',
+            status: 'Disptached',
             items: '2',
-            location: '🇲🇽 Mexico City, MX',
+            location: "///cosmetic.overlaid.typically",
+            weight: "Weight : 131 gm",
+            dimension: "Dimensions : 15*15 cm", 
             type: 'Subscription',
             description: 'Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.'
         },
@@ -43,9 +47,11 @@ function OrdersTable({
             date: '22/01/2021',
             customer: 'Ivan Mesaros',
             total: '$89.00',
-            status: 'Approved',
+            status: 'Pending',
             items: '2',
-            location: '🇮🇹 Milan, IT',
+            location: "///cosmetic.overlaid.typically",
+            weight: "Weight : 131 gm",
+            dimension: "Dimensions : 15*15 cm", 
             type: 'One-time',
             description: 'Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.'
         },
@@ -58,7 +64,9 @@ function OrdersTable({
             total: '$59.00',
             status: 'Pending',
             items: '1',
-            location: '🇮🇹 Bologna, IT',
+            location: "///cosmetic.overlaid.typically",
+            weight: "Weight : 131 gm",
+            dimension: "Dimensions : 15*15 cm", 
             type: 'One-time',
             description: 'Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.'
         },
@@ -69,9 +77,11 @@ function OrdersTable({
             date: '22/01/2021',
             customer: 'Vicky Jung',
             total: '$39.00',
-            status: 'Refunded',
+            status: 'Disptached',
             items: '1',
-            location: '🇬🇧 London, UK',
+            location: "///cosmetic.overlaid.typically",
+            weight: "Weight : 131 gm",
+            dimension: "Dimensions : 15*15 cm", 
             type: 'Subscription',
             description: 'Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.'
         },
@@ -82,9 +92,11 @@ function OrdersTable({
             date: '21/01/2021',
             customer: 'Tisho Yanchev',
             total: '$59.00',
-            status: 'Approved',
+            status: 'Disptached',
             items: '1',
-            location: '🇫🇷 Paris, FR',
+            location: "///cosmetic.overlaid.typically",
+            weight: "Weight : 131 gm",
+            dimension: "Dimensions : 15*15 cm", 
             type: 'One-time',
             description: 'Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.'
         },
@@ -95,9 +107,11 @@ function OrdersTable({
             date: '21/01/2021',
             customer: 'James Cameron',
             total: '$89.00',
-            status: 'Approved',
+            status: 'Pending    ',
             items: '1',
-            location: '🇫🇷 Marseille, FR',
+            location: "///cosmetic.overlaid.typically",
+            weight: "Weight : 131 gm",
+            dimension: "Dimensions : 15*15 cm", 
             type: 'Subscription',
             description: 'Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.'
         },
@@ -108,9 +122,11 @@ function OrdersTable({
             date: '21/01/2021',
             customer: 'Haruki Masuno',
             total: '$129.00',
-            status: 'Approved',
+            status: 'Disptached',
             items: '2',
-            location: '🇺🇸 New York, USA',
+            location: "///cosmetic.overlaid.typically",
+            weight: "Weight : 131 gm",
+            dimension: "Dimensions : 15*15 cm", 
             type: 'Subscription',
             description: 'Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.'
         },
@@ -123,7 +139,9 @@ function OrdersTable({
             total: '$89.00',
             status: 'Pending',
             items: '2',
-            location: '🇨🇳 Shanghai, CN',
+            location: "///cosmetic.overlaid.typically",
+            weight: "Weight : 131 gm",
+            dimension: "Dimensions : 15*15 cm", 
             type: 'One-time',
             description: 'Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.'
         },
@@ -134,9 +152,11 @@ function OrdersTable({
             date: '21/01/2021',
             customer: 'Carolyn McNeail',
             total: '$59.00',
-            status: 'Refunded',
+            status: 'Disptached',
             items: '1',
-            location: '🇬🇧 Sheffield, UK',
+            location: "///cosmetic.overlaid.typically",
+            weight: "Weight : 131 gm",
+            dimension: "Dimensions : 15*15 cm", 
             type: 'Subscription',
             description: 'Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.'
         }
@@ -176,16 +196,16 @@ function OrdersTable({
     return (
         <div className="bg-white shadow-lg rounded-sm border border-slate-200 relative">
             <header className="px-5 py-4">
-                <h2 className="font-semibold text-slate-800">All Patients <span className="text-slate-400 font-medium">442</span></h2>
+                <h2 className="font-semibold text-slate-800">Total Missions <span className="text-slate-400 font-medium">442</span></h2>
             </header>
             <div>
 
                 {/* Table */}
                 <div className="overflow-x-auto">
-                    <table className="table-auto w-full divide-y divide-slate-200">
+                    <table className="table-auto w-full divide-y">
                         {/* Table header */}
-                        <thead className="text-xs uppercase text-slate-500 bg-slate-50 border-t border-slate-200">
-                            <tr>
+                        {/* <thead >
+                            <tr> */}
                                 {/* <th className="px-2 first:pl-5 last:pr-5 py-3 whitespace-nowrap w-px">
                   <div className="flex items-center">
                     <label className="inline-flex">
@@ -218,26 +238,28 @@ function OrdersTable({
                 <th className="px-2 first:pl-5 last:pr-5 py-3 whitespace-nowrap">
                   <div className="font-semibold text-left">Payment type</div>
                 </th> */}
-                                <th className="px-2 first:pl-5 last:pr-5 py-3 whitespace-nowrap">
+                                {/* <th className="px-2 first:pl-5 last:pr-5 py-3 whitespace-nowrap">
                                     <span className="sr-only">Menu</span>
                                 </th>
                             </tr>
-                        </thead>
+                        </thead> */}
                         {/* Table body */}
                         {
                             list.map(order => {
                                 return (
                                     <Orders
                                         key={order.id}
-                                        id={order.id}
+                                        // id={order.id} 
                                         // image={order.image}
-                                        // order={order.order}
+                                        order={order.order}
                                         // date={order.date}
                                         customer={order.customer}
                                         // total={order.total}
-                                        // status={order.status}
+                                        status={order.status}
                                         // items={order.items}
-                                        // location={order.location}
+                                        location={order.location} 
+                                        weight={order.weight}
+                                        dimension={order.dimension}
                                         // type={order.type}
                                         description={order.description}
                                         handleClick={handleClick}
@@ -254,4 +276,4 @@ function OrdersTable({
     );
 }
 
-export default OrdersTable;
+export default MissionTable;

@@ -24,7 +24,7 @@ function UsersTabsCard(props) {
           </div>
           {/* Image + name */}
           <header>
-            {/* <div className="flex justify-center mb-2">
+            <div className="flex justify-center mb-2">
               <Link className="relative inline-flex items-start" to={props.link}>
                 <div className="absolute top-0 right-0 -mr-2 bg-white rounded-full shadow" aria-hidden="true">
                   <svg className="w-8 h-8 fill-current text-amber-500" viewBox="0 0 32 32">
@@ -33,7 +33,7 @@ function UsersTabsCard(props) {
                 </div>
                 <img className="rounded-full" src={props.image} width="64" height="64" alt={props.name} />
               </Link>
-            </div> */}
+            </div>
             <div className="text-center">
               <Link className="inline-flex text-slate-800 hover:text-slate-900" to={props.link}>
                 <h2 className="text-xl leading-snug justify-center font-semibold">{props.name}</h2>

@@ -1,6 +1,6 @@
 import React from 'react';
 
-function InvoicesTableItem(props) {
+function DeliveryTableItems(props) {
 
     const totalColor = (status) => {
         switch (status) {
@@ -106,4 +106,4 @@ function InvoicesTableItem(props) {
     );
 }
 
-export default InvoicesTableItem;
+export default DeliveryTableItems;

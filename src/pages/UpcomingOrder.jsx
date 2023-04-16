@@ -3,8 +3,9 @@ import React, { useState } from "react";
 import Sidebar from "../partials/Sidebar";
 import Header from "../partials/Header";
 import SearchForm from "../partials/actions/SearchForm";
-import UsersTabsCard from "../partials/community/UsersTabsCard";
+// import UsersTabsCard from "../partials/community/UsersTabsCard"; 
 import PaginationNumeric from "../components/PaginationNumeric";
+// import UpcomingOrdersCard from "../partials/community/UpcomingOrdersCards"; 
 
 import Image01 from "../images/user-64-01.jpg";
 import Image02 from "../images/user-64-02.jpg";
@@ -18,6 +19,7 @@ import Image09 from "../images/user-64-09.jpg";
 import Image10 from "../images/user-64-10.jpg";
 import Image11 from "../images/user-64-11.jpg";
 import Image12 from "../images/user-64-12.jpg";
+import UpcomingOrdersCards from "../partials/community/UpcomingOrdersCards";
 
 function UpcomingOrders() {
   const items = [
@@ -25,8 +27,11 @@ function UpcomingOrders() {
       id: 0,
       name: "Dominik McNeail",
       image: Image01,
+      order: '#123567',
       link: "#0",
-      location: "🇮🇹",
+      location: "///cosmetic.overlaid.typically",
+      weight: "Weight : 131 gm",
+      dimension: "Dimensions : 15*15 cm", 
       content:
         "Fitness Fanatic, Design Enthusiast, Mentor, Meetup Organizer & PHP Lover.",
     },
@@ -34,8 +39,11 @@ function UpcomingOrders() {
       id: 1,
       name: "Ivan Mesaros",
       image: Image02,
+      order: '#123567',
       link: "#0",
-      location: "🇫🇷",
+      location: "///cosmetic.overlaid.typically",
+      weight: "Weight : 131 gm",
+      dimension: "Dimensions : 15*15 cm", 
       content:
         "Fitness Fanatic, Design Enthusiast, Mentor, Meetup Organizer & PHP Lover.",
     },
@@ -43,8 +51,11 @@ function UpcomingOrders() {
       id: 2,
       name: "Tisha Yanchev",
       image: Image03,
+      order: '#123567',
       link: "#0",
-      location: "🇩🇪",
+      location: "///cosmetic.overlaid.typically",
+      weight: "Weight : 131 gm",
+      dimension: "Dimensions : 15*15 cm", 
       content:
         "Fitness Fanatic, Design Enthusiast, Mentor, Meetup Organizer & PHP Lover.",
     },
@@ -52,8 +63,11 @@ function UpcomingOrders() {
       id: 3,
       name: "Sergio Gonnelli",
       image: Image04,
+      order: '#123567',
       link: "#0",
-      location: "🇮🇹",
+      location: "///cosmetic.overlaid.typically",
+      weight: "Weight : 131 gm",
+      dimension: "Dimensions : 15*15 cm", 
       content:
         "Fitness Fanatic, Design Enthusiast, Mentor, Meetup Organizer & PHP Lover.",
     },
@@ -61,8 +75,11 @@ function UpcomingOrders() {
       id: 4,
       name: "Jerzy Wierzy",
       image: Image05,
+      order: '#123567',
       link: "#0",
-      location: "🇪🇸",
+      location: "///cosmetic.overlaid.typically",
+      weight: "Weight : 131 gm",
+      dimension: "Dimensions : 15*15 cm", 
       content:
         "Fitness Fanatic, Design Enthusiast, Mentor, Meetup Organizer & PHP Lover.",
     },
@@ -70,8 +87,11 @@ function UpcomingOrders() {
       id: 5,
       name: "Mirko Grubisic",
       image: Image06,
+      order: '#123567',
       link: "#0",
-      location: "🇩🇪",
+      location: "///cosmetic.overlaid.typically",
+      weight: "Weight : 131 gm",
+      dimension: "Dimensions : 15*15 cm", 
       content:
         "Fitness Fanatic, Design Enthusiast, Mentor, Meetup Organizer & PHP Lover.",
     },
@@ -79,8 +99,11 @@ function UpcomingOrders() {
       id: 6,
       name: "Alisha Acharya",
       image: Image07,
+      order: '#123567',
       link: "#0",
-      location: "🇬🇧",
+      location: "///cosmetic.overlaid.typically",
+      weight: "Weight : 131 gm",
+      dimension: "Dimensions : 15*15 cm", 
       content:
         "Fitness Fanatic, Design Enthusiast, Mentor, Meetup Organizer & PHP Lover.",
     },
@@ -88,8 +111,11 @@ function UpcomingOrders() {
       id: 7,
       name: "Brian Halligan",
       image: Image08,
+      order: '#123567',
       link: "#0",
-      location: "🇺🇸",
+      location: "///cosmetic.overlaid.typically",
+      weight: "Weight : 131 gm",
+      dimension: "Dimensions : 15*15 cm", 
       content:
         "Fitness Fanatic, Design Enthusiast, Mentor, Meetup Organizer & PHP Lover.",
     },
@@ -97,8 +123,11 @@ function UpcomingOrders() {
       id: 8,
       name: "Patricia Semklo",
       image: Image09,
+      order: '#123567',
       link: "#0",
-      location: "🇮🇳",
+      location: "///cosmetic.overlaid.typically",
+      weight: "Weight : 131 gm",
+      dimension: "Dimensions : 15*15 cm", 
       content:
         "Fitness Fanatic, Design Enthusiast, Mentor, Meetup Organizer & PHP Lover.",
     },
@@ -106,8 +135,11 @@ function UpcomingOrders() {
       id: 9,
       name: "Maria Martinez",
       image: Image10,
+      order: '#123567',
       link: "#0",
-      location: "🇮🇹",
+      location: "///cosmetic.overlaid.typically",
+      weight: "Weight : 131 gm",
+      dimension: "Dimensions : 15*15 cm", 
       content:
         "Fitness Fanatic, Design Enthusiast, Mentor, Meetup Organizer & PHP Lover.",
     },
@@ -115,8 +147,11 @@ function UpcomingOrders() {
       id: 10,
       name: "Vedad Siljak",
       image: Image11,
+      order: '#123567',
       link: "#0",
-      location: "🇨🇦",
+      location: "///cosmetic.overlaid.typically",
+      weight: "Weight : 131 gm",
+      dimension: "Dimensions : 15*15 cm", 
       content:
         "Fitness Fanatic, Design Enthusiast, Mentor, Meetup Organizer & PHP Lover.",
     },
@@ -124,8 +159,11 @@ function UpcomingOrders() {
       id: 11,
       name: "Dominik Lamakani",
       image: Image12,
+      order: '#123567',
       link: "#0",
-      location: "🇧🇪",
+      location: "///cosmetic.overlaid.typically",
+      weight: "Weight : 131 gm",
+      dimension: "Dimensions : 15*15 cm", 
       content:
         "Fitness Fanatic, Design Enthusiast, Mentor, Meetup Organizer & PHP Lover.",
     },
@@ -141,7 +179,7 @@ function UpcomingOrders() {
       {/* Content area */}
       <div className="relative flex flex-col flex-1 overflow-y-auto overflow-x-hidden">
         {/*  Site header */}
-        <Header sidebarOpen={sidebarOpen} setSidebarOpen={setSidebarOpen} />
+        <Header sidebarOpen={sidebarOpen} setSidebarOpen={setSidebarOpen} /> 
 
         <main>
           <div className="px-4 sm:px-6 lg:px-8 py-8 w-full max-w-9xl mx-auto">
@@ -159,7 +197,7 @@ function UpcomingOrders() {
                 {/* Search form */}
                 <SearchForm />
                 {/* Add member button */}
-                <button className="btn bg-indigo-500 hover:bg-indigo-600 text-white">
+                {/* <button className="btn bg-indigo-500 hover:bg-indigo-600 text-white">
                   <svg
                     className="w-4 h-4 fill-current opacity-50 shrink-0"
                     viewBox="0 0 16 16"
@@ -167,15 +205,15 @@ function UpcomingOrders() {
                     <path d="M15 7H9V1c0-.6-.4-1-1-1S7 .4 7 1v6H1c-.6 0-1 .4-1 1s.4 1 1 1h6v6c0 .6.4 1 1 1s1-.4 1-1V9h6c.6 0 1-.4 1-1s-.4-1-1-1z" />
                   </svg>
                   <span className="hidden xs:block ml-2">Add Member</span>
-                </button>
+                </button> */}
               </div>
             </div>
 
             {/* Cards */}
-            <div className="grid grid-cols-12 gap-6">
+            <div className="grid grid-cols-12 gap-6"> 
               {items.map((item) => {
                 return (
-                  <UsersTabsCard
+                  <UpcomingOrdersCards
                     key={item.id}
                     id={item.id}
                     name={item.name}
@@ -183,6 +221,9 @@ function UpcomingOrders() {
                     link={item.link}
                     location={item.location}
                     content={item.content}
+                    order={item.order}
+                    weight={item.weight}
+                    dimension={item.dimension}
                   />
                 );
               })}

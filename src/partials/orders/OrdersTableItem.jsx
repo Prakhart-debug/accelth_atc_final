@@ -6,7 +6,7 @@ function OrdersTableItem(props) {
 
   const statusColor = (status) => {
     switch (status) {
-      case 'Approved':
+      case 'Disptached':
         return 'bg-emerald-100 text-emerald-600';
       case 'Refunded':
         return 'bg-amber-100 text-amber-600';
@@ -44,14 +44,13 @@ function OrdersTableItem(props) {
             </label>
           </div>
         </td> */}
-        {/* <td className="px-2 first:pl-5 last:pr-5 py-3 whitespace-nowrap">
+        <td className="px-2 first:pl-5 last:pr-5 py-3 whitespace-nowrap">
           <div className="flex items-center text-slate-800">
-            <div className="w-10 h-10 shrink-0 flex items-center justify-center bg-slate-100 rounded-full mr-2 sm:mr-3">
-              <img className="ml-1" src={props.image} width="20" height="20" alt={props.order} />
+            <div className="w-10 h-10 shrink-0 flex items-center justify-center">
             </div>
             <div className="font-medium text-sky-500">{props.order}</div>
           </div>
-        </td> */}
+        </td>
         {/* <td className="px-2 first:pl-5 last:pr-5 py-3 whitespace-nowrap">
           <div>{props.date}</div>
         </td> */}
@@ -61,9 +60,9 @@ function OrdersTableItem(props) {
         {/* <td className="px-2 first:pl-5 last:pr-5 py-3 whitespace-nowrap">
           <div className="text-left font-medium text-emerald-500">{props.total}</div>
         </td> */}
-        {/* <td className="px-2 first:pl-5 last:pr-5 py-3 whitespace-nowrap">
+        <td className="px-2 first:pl-5 last:pr-5 py-3 whitespace-nowrap">
           <div className={`inline-flex font-medium rounded-full text-center px-2.5 py-0.5 ${statusColor(props.status)}`}>{props.status}</div>
-        </td> */}
+        </td>
         {/* <td className="px-2 first:pl-5 last:pr-5 py-3 whitespace-nowrap">
           <div className="text-center">{props.items}</div>
         </td>
@@ -84,7 +83,7 @@ function OrdersTableItem(props) {
               onClick={() => setDescriptionOpen(!descriptionOpen)}
               aria-controls={`description-${props.id}`}
             >
-              <span className="sr-only">Menu</span>
+              {/* <span className="sr-only">Menu</span>  */}
               <svg className="w-8 h-8 fill-current" viewBox="0 0 32 32">
                 <path d="M16 20l-5.4-5.4 1.4-1.4 4 4 4-4 1.4 1.4z" />
               </svg>

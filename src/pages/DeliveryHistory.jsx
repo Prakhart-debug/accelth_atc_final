@@ -6,7 +6,9 @@ import SearchForm from "../partials/actions/SearchForm";
 import DeleteButton from "../partials/actions/DeleteButton";
 import DateSelect from "../components/DateSelect";
 import FilterButton from "../components/DropdownFilter";
-import InvoicesTable from "../partials/invoices/InvoicesTable";
+// import InvoicesTable from "../partials/invoices/InvoicesTable"; 
+// import InvoicesTable from "../partials/invoices/InvoicesTable"; 
+import DeliveryTable from "../partials/invoices/DeliveryHistoryTable";
 import PaginationClassic from "../components/PaginationClassic";
 
 function DeliveryHistory() {
@@ -34,16 +36,16 @@ function DeliveryHistory() {
               {/* Left: Title */}
               <div className="mb-4 sm:mb-0">
                 <h1 className="text-2xl md:text-3xl text-slate-800 font-bold">
-                  Invoices ✨
+                  AirBound Inc.✨
                 </h1>
               </div>
 
               {/* Right: Actions */}
               <div className="grid grid-flow-col sm:auto-cols-max justify-start sm:justify-end gap-2">
                 {/* Search form */}
-                <SearchForm placeholder="Search by invoice ID…" />
+                <SearchForm placeholder="Search by ID…" />
                 {/* Create invoice button */}
-                <button className="btn bg-indigo-500 hover:bg-indigo-600 text-white">
+                {/* <button className="btn bg-indigo-500 hover:bg-indigo-600 text-white">
                   <svg
                     className="w-4 h-4 fill-current opacity-50 shrink-0"
                     viewBox="0 0 16 16"
@@ -51,7 +53,7 @@ function DeliveryHistory() {
                     <path d="M15 7H9V1c0-.6-.4-1-1-1S7 .4 7 1v6H1c-.6 0-1 .4-1 1s.4 1 1 1h6v6c0 .6.4 1 1 1s1-.4 1-1V9h6c.6 0 1-.4 1-1s-.4-1-1-1z" />
                   </svg>
                   <span className="hidden xs:block ml-2">Create Invoice</span>
-                </button>
+                </button> */}
               </div>
             </div>
 
@@ -88,14 +90,14 @@ function DeliveryHistory() {
                 {/* Delete button */}
                 <DeleteButton selectedItems={selectedItems} />
                 {/* Dropdown */}
-                <DateSelect />
+                <DateSelect /> 
                 {/* Filter button */}
-                <FilterButton align="right" />
+                {/* <FilterButton align="right" /> */}
               </div>
             </div>
 
             {/* Table */}
-            <InvoicesTable selectedItems={handleSelectedItems} />
+            <DeliveryTable selectedItems={handleSelectedItems} />
 
             {/* Pagination */}
             <div className="mt-8">

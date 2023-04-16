@@ -1,15 +1,15 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import EditMenu from '../../components/DropdownEditMenu';
+// import EditMenu from '../../components/DropdownEditMenu';
 
-function UsersTabsCard(props) {
+function UpcomingOrdersCards(props) {
     return (
         <div className="col-span-full sm:col-span-6 xl:col-span-3 bg-white shadow-lg rounded-sm border border-slate-200">
             <div className="flex flex-col h-full">
                 {/* Card top */}
                 <div className="grow p-5">
                     {/* Menu button */}
-                    <div className="relative">
+                    {/* <div className="relative">
                         <EditMenu align="right" className="absolute top-0 right-0 inline-flex">
                             <li>
                                 <Link className="font-medium text-sm text-slate-600 hover:text-slate-800 flex py-1 px-3" to="#0">Option 1</Link>
@@ -21,10 +21,10 @@ function UsersTabsCard(props) {
                                 <Link className="font-medium text-sm text-rose-500 hover:text-rose-600 flex py-1 px-3" to="#0">Remove</Link>
                             </li>
                         </EditMenu>
-                    </div>
+                    </div> */}
                     {/* Image + name */}
                     <header>
-                        <div className="flex justify-center mb-2">
+                        {/* <div className="flex justify-center mb-2">
                             <Link className="relative inline-flex items-start" to={props.link}>
                                 <div className="absolute top-0 right-0 -mr-2 bg-white rounded-full shadow" aria-hidden="true">
                                     <svg className="w-8 h-8 fill-current text-amber-500" viewBox="0 0 32 32">
@@ -33,28 +33,38 @@ function UsersTabsCard(props) {
                                 </div>
                                 <img className="rounded-full" src={props.image} width="64" height="64" alt={props.name} />
                             </Link>
-                        </div>
+                        </div> */}
                         <div className="text-center">
                             <Link className="inline-flex text-slate-800 hover:text-slate-900" to={props.link}>
                                 <h2 className="text-xl leading-snug justify-center font-semibold">{props.name}</h2>
                             </Link>
                         </div>
-                        <div className="flex justify-center items-center"><span className="text-sm font-medium text-slate-400 -mt-0.5 mr-1">-&gt;</span> <span>{props.location}</span></div>
+                        <div className="flex justify-center items-center text-red-600">
+                            {/* <svg className="w-4 h-4 fill-current object-fill shrink-0 mr-2 " viewBox="0 0 16 16">
+                                <path d="M10,0C4.5,0,0,4.5,0,10c0,5.5,10,22,10,22s10-16.5,10-22C20,4.5,15.5,0,10,0z M10,13.5c-1.9,0-3.5-1.6-3.5-3.5S8.1,6.5,10,6.5s3.5,1.6,3.5,3.5S11.9,13.5,10,13.5z" />
+                            </svg > */}
+                            <span>{props.location}</span></div>
+                        <div className="flex justify-center items-center text-emerald-600">
+                            <span>
+                                {props.order}
+                            </span>
+                        </div>
                     </header>
                     {/* Bio */}
                     <div className="text-center mt-2">
-                        <div className="text-sm">{props.content}</div>
+                        <div className="text-sm">{props.weight}</div>
+                        <div className="text-sm">{props.dimension}</div>
                     </div>
                 </div>
                 {/* Card footer */}
                 <div className="border-t border-slate-200">
-                    <Link className="block text-center text-sm text-indigo-500 hover:text-indigo-600 font-medium px-3 py-4" to="/messages">
+                    <Link className="block text-center text-sm text-indigo-500 hover:text-indigo-600 font-medium px-3 py-4" to="#">
                         <div className="flex items-center justify-center">
                             <svg className="w-4 h-4 fill-current shrink-0 mr-2" viewBox="0 0 16 16">
                                 <path d="M8 0C3.6 0 0 3.1 0 7s3.6 7 8 7h.6l5.4 2v-4.4c1.2-1.2 2-2.8 2-4.6 0-3.9-3.6-7-8-7zm4 10.8v2.3L8.9 12H8c-3.3 0-6-2.2-6-5s2.7-5 6-5 6 2.2 6 5c0 2.2-2 3.8-2 3.8z" />
                             </svg>
-                            <span>Send Message</span>
-                        </div>
+                            <span> Create Mission </span>
+                        </div> 
                     </Link>
                 </div>
             </div>
@@ -62,4 +72,4 @@ function UsersTabsCard(props) {
     );
 }
 
-export default UsersTabsCard;
+export default UpcomingOrdersCards;
