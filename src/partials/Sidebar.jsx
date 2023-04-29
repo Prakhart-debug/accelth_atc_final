@@ -267,6 +267,47 @@ function Sidebar({ sidebarOpen, setSidebarOpen }) {
                 </NavLink>
               </li>
 
+              {/* Your Drones */}
+              <li
+                className={`px-3 py-2 rounded-sm mb-0.5 last:mb-0 ${
+                  pathname.includes("yourdrones") && "bg-slate-900"
+                }`}
+              >
+                <NavLink
+                  end
+                  to="/yourdrones"
+                  className={`block text-slate-200 truncate transition duration-150 ${
+                    pathname.includes("yourdrones")
+                      ? "hover:text-slate-200"
+                      : "hover:text-white"
+                  }`}
+                >
+                  <div className="flex items-center">
+                    <svg className="shrink-0 h-6 w-6" viewBox="0 0 24 24">
+                      <path
+                        className={`fill-current ${
+                          pathname.includes("yourdrones")
+                            ? "text-indigo-500"
+                            : "text-slate-600"
+                        }`}
+                        d="M1 3h22v20H1z"
+                      />
+                      <path
+                        className={`fill-current ${
+                          pathname.includes("yourdrones")
+                            ? "text-indigo-300"
+                            : "text-slate-400"
+                        }`}
+                        d="M21 3h2v4H1V3h2V1h4v2h10V1h4v2Z"
+                      />
+                    </svg>
+                    <span className="text-sm font-medium ml-3 lg:opacity-0 lg:sidebar-expanded:opacity-100 2xl:opacity-100 duration-200">
+                      Your Drones
+                    </span>
+                  </div>
+                </NavLink>
+              </li>
+
               {/* Missions */}
               <li
                 className={`px-3 py-2 rounded-sm mb-0.5 last:mb-0 ${
@@ -348,6 +389,47 @@ function Sidebar({ sidebarOpen, setSidebarOpen }) {
                   </div>
                 </NavLink>
               </li>
+              
+              {/* Drone History */}
+              <li
+                className={`px-3 py-2 rounded-sm mb-0.5 last:mb-0 ${
+                  pathname.includes("dronehistory") && "bg-slate-900"
+                }`}
+              >
+                <NavLink
+                  end
+                  to="/dronehistory"
+                  className={`block text-slate-200 truncate transition duration-150 ${
+                    pathname.includes("dronehistory")
+                      ? "hover:text-slate-200"
+                      : "hover:text-white"
+                  }`}
+                >
+                  <div className="flex items-center">
+                    <svg className="shrink-0 h-6 w-6" viewBox="0 0 24 24">
+                      <path
+                        className={`fill-current ${
+                          pathname.includes("dronehistory")
+                            ? "text-indigo-500"
+                            : "text-slate-600"
+                        }`}
+                        d="M1 3h22v20H1z"
+                      />
+                      <path
+                        className={`fill-current ${
+                          pathname.includes("dronehistory")
+                            ? "text-indigo-300"
+                            : "text-slate-400"
+                        }`}
+                        d="M21 3h2v4H1V3h2V1h4v2h10V1h4v2Z"
+                      />
+                    </svg>
+                    <span className="text-sm font-medium ml-3 lg:opacity-0 lg:sidebar-expanded:opacity-100 2xl:opacity-100 duration-200">
+                      Drone History
+                    </span>
+                  </div>
+                </NavLink>
+              </li>
 
               {/* Settings */}
               <SidebarLinkGroup activecondition={pathname.includes("settings")}>

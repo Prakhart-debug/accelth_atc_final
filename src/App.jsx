@@ -80,6 +80,9 @@ import ATCDashboard from "./pages/ATCdashboard";
 import UpcomingOrders from "./pages/UpcomingOrder";
 import Missions from "./pages/Missions";
 import DeliveryHistory from "./pages/DeliveryHistory";
+import CreateMission from "./pages/CreateMission";
+import YourDrones from "./pages/YourDrones";
+import DroneHistory from "./pages/DroneHistory";
 
 // import UpcomingOrdersTabs from './pages/community/UpcomingOrdersTab';
 // import UpcomingOrdersTabs from './pages/community/UpcomingOrdersTab';
@@ -173,7 +176,10 @@ function App() {
         <Route path="/atcdashboard" element={<ATCDashboard />} />
         <Route path="/upcomingorders" element={<UpcomingOrders />} />
         <Route path="/missions" element={<Missions />} />
+        <Route path="/createmission" element={<CreateMission />} />
+        <Route path="/yourdrones" element={<YourDrones />} />
         <Route path="/deliveryhistory" element={<DeliveryHistory />} />
+        <Route path="/dronehistory" element={<DroneHistory />} />
         {/* <Route path="/community/upcoming-orders" element={<UpcomingOrders />} />  */}
         <Route path="*" element={<PageNotFound />} />
       </Routes>
