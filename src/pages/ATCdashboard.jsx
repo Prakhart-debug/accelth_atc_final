@@ -61,7 +61,7 @@ function ATCDashboard() {
             </div>
 
             {/* Cards */}
-            <div className="grid grid-cols-12 gap-8">
+            <div className="grid grid-cols-12 gap-4">
               {/* Line chart (AirBound Plus) */}
               <DashboardCard01 />
               {/* Line chart (AirBound Advanced) */}

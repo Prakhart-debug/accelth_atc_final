@@ -64,7 +64,8 @@ function Sidebar({ sidebarOpen, setSidebarOpen }) {
       <div
         id="sidebar"
         ref={sidebar}
-        className={`flex flex-col absolute z-40 left-0 top-0 lg:static lg:left-auto lg:top-auto lg:translate-x-0 h-screen overflow-y-scroll lg:overflow-y-auto no-scrollbar w-64 lg:w-20 lg:sidebar-expanded:!w-64 2xl:!w-64 shrink-0 bg-slate-800 p-4 transition-all duration-200 ease-in-out ${
+        className={`flex flex-col absolute z-40 left-0 top-0 lg:static lg:left-auto lg:top-auto lg:translate-x-0 h-screen overflow-y-scroll lg:overflow-y-auto no-scrollbar w-64 lg:w-20 lg:sidebar-expanded:!w-64  shrink-0 bg-slate-800 p-4 transition-all duration-200 ease-in-out ${
+          // className={`flex flex-col absolute z-40 left-0 top-0 lg:static lg:left-auto lg:top-auto lg:translate-x-0 h-screen overflow-y-scroll lg:overflow-y-auto no-scrollbar w-64 lg:w-20 lg:sidebar-expanded:!w-64 2xl:!w-64 shrink-0 bg-slate-800 p-4 transition-all duration-200 ease-in-out ${
           sidebarOpen ? "translate-x-0" : "-translate-x-64"
         }`}
       >
@@ -148,14 +149,14 @@ function Sidebar({ sidebarOpen, setSidebarOpen }) {
               {/* Maps */}
               <li
                 className={`px-3 py-2 rounded-sm mb-0.5 last:mb-0 ${
-                  pathname.includes("Maps") && "bg-slate-900"
+                  pathname === "/" && "bg-slate-900"
                 }`}
               >
                 <NavLink
                   end
-                  to="/Maps"
+                  to="/"
                   className={`block text-slate-200 truncate transition duration-150 ${
-                    pathname.includes("Maps")
+                    pathname === "/"
                       ? "hover:text-slate-200"
                       : "hover:text-white"
                   }`}
@@ -164,7 +165,7 @@ function Sidebar({ sidebarOpen, setSidebarOpen }) {
                     <svg className="shrink-0 h-6 w-6" viewBox="0 0 24 24">
                       <path
                         className={`fill-current ${
-                          pathname.includes("Maps")
+                          pathname === "/"
                             ? "text-indigo-500"
                             : "text-slate-600"
                         }`}
@@ -172,7 +173,7 @@ function Sidebar({ sidebarOpen, setSidebarOpen }) {
                       />
                       <path
                         className={`fill-current ${
-                          pathname.includes("Maps")
+                          pathname === "/"
                             ? "text-indigo-300"
                             : "text-slate-400"
                         }`}
@@ -189,14 +190,14 @@ function Sidebar({ sidebarOpen, setSidebarOpen }) {
               {/* ATCdashboard */}
               <li
                 className={`px-3 py-2 rounded-sm mb-0.5 last:mb-0 ${
-                  pathname.includes("atcdashboard") && "bg-slate-900"
+                  pathname === "/atcdashboard" && "bg-slate-900"
                 }`}
               >
                 <NavLink
                   end
                   to="/atcdashboard"
                   className={`block text-slate-200 truncate transition duration-150 ${
-                    pathname.includes("atcdashboard")
+                    pathname === "/atcdashboard"
                       ? "hover:text-slate-200"
                       : "hover:text-white"
                   }`}
@@ -205,7 +206,7 @@ function Sidebar({ sidebarOpen, setSidebarOpen }) {
                     <svg className="shrink-0 h-6 w-6" viewBox="0 0 24 24">
                       <path
                         className={`fill-current ${
-                          pathname.includes("atcdashboard")
+                          pathname === "/atcdashboard"
                             ? "text-indigo-500"
                             : "text-slate-600"
                         }`}
@@ -213,7 +214,7 @@ function Sidebar({ sidebarOpen, setSidebarOpen }) {
                       />
                       <path
                         className={`fill-current ${
-                          pathname.includes("atcdashboard")
+                          pathname === "/atcdashboard"
                             ? "text-indigo-300"
                             : "text-slate-400"
                         }`}
@@ -389,7 +390,7 @@ function Sidebar({ sidebarOpen, setSidebarOpen }) {
                   </div>
                 </NavLink>
               </li>
-              
+
               {/* Drone History */}
               <li
                 className={`px-3 py-2 rounded-sm mb-0.5 last:mb-0 ${
@@ -429,7 +430,8 @@ function Sidebar({ sidebarOpen, setSidebarOpen }) {
                     </span>
                   </div>
                 </NavLink>
-              </li>
+                           
+              </li>
 
               {/* Settings */}
               <SidebarLinkGroup activecondition={pathname.includes("settings")}>
@@ -801,7 +803,7 @@ function Sidebar({ sidebarOpen, setSidebarOpen }) {
           </div>
         </div>
         {/* Expand / collapse button */}
-        <div className="pt-3 hidden lg:inline-flex 2xl:hidden justify-end mt-auto">
+        <div className="pt-3 hidden lg:inline-flex  justify-end mt-auto">
           <div className="px-3 py-2">
             <button onClick={() => setSidebarExpanded(!sidebarExpanded)}>
               <span className="sr-only">Expand / collapse sidebar</span>

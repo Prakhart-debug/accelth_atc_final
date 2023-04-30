@@ -83,6 +83,8 @@ import DeliveryHistory from "./pages/DeliveryHistory";
 import CreateMission from "./pages/CreateMission";
 import YourDrones from "./pages/YourDrones";
 import DroneHistory from "./pages/DroneHistory";
+import ProtectedRoute from "./pages/ProtectedRoute";
+import { UserAuthContextProvider } from "./context/UserAuthContext";
 
 // import UpcomingOrdersTabs from './pages/community/UpcomingOrdersTab';
 // import UpcomingOrdersTabs from './pages/community/UpcomingOrdersTab';
@@ -98,91 +100,100 @@ function App() {
 
   return (
     <>
-      <Routes>
-        <Route exact path="/" element={<DroneFeed />} />
-        <Route path="/DroneFeed/analytics" element={<Analytics />} />
-        <Route path="/DroneFeed/fintech" element={<Fintech />} />
-        <Route path="/ecommerce/customers" element={<Customers />} />
-        <Route path="/ecommerce/orders" element={<Orders />} />
-        <Route path="/ecommerce/invoices" element={<Invoices />} />
-        <Route path="/ecommerce/shop" element={<Shop />} />
-        <Route path="/ecommerce/shop-2" element={<Shop2 />} />
-        <Route path="/ecommerce/product" element={<Product />} />
-        <Route path="/ecommerce/cart" element={<Cart />} />
-        <Route path="/ecommerce/cart-2" element={<Cart2 />} />
-        <Route path="/ecommerce/cart-3" element={<Cart3 />} />
-        <Route path="/ecommerce/pay" element={<Pay />} />
-        <Route path="/campaigns" element={<Campaigns />} />
-        <Route path="/community/users-tabs" element={<UsersTabs />} />
-        {/* <Route path="/community/upcoming-orders-tab" element={<UpcomingOrdersTabs/>} />  */}
-        <Route path="/community/users-tiles" element={<UsersTiles />} />
-        <Route path="/community/profile" element={<Profile />} />
-        <Route path="/community/feed" element={<Feed />} />
-        <Route path="/community/forum" element={<Forum />} />
-        <Route path="/community/forum-post" element={<ForumPost />} />
-        <Route path="/community/meetups" element={<Meetups />} />
-        <Route path="/community/meetups-post" element={<MeetupsPost />} />
-        <Route path="/finance/cards" element={<CreditCards />} />
-        <Route path="/finance/transactions" element={<Transactions />} />
-        <Route
-          path="/finance/transaction-details"
-          element={<TransactionDetails />}
-        />
-        <Route path="/job/job-listing" element={<JobListing />} />
-        <Route path="/job/job-post" element={<JobPost />} />
-        <Route path="/job/company-profile" element={<CompanyProfile />} />
-        <Route path="/messages" element={<Messages />} />
-        <Route path="/tasks/kanban" element={<TasksKanban />} />
-        <Route path="/tasks/list" element={<TasksList />} />
-        <Route path="/inbox" element={<Inbox />} />
-        <Route path="/calendar" element={<Calendar />} />
-        <Route path="/scribe" element={<Scribe />} />
-        <Route path="/newscribe" element={<NewScribe />} />
-        <Route path="/diagnosis" element={<Diagnosis />} />
-        <Route path="/his_dashboard" element={<HIS_Dashboard />} />
-        <Route path="/maps" element={<Maps />} />
-        <Route path="/settings/account" element={<Account />} />
-        <Route path="/settings/notifications" element={<Notifications />} />
-        <Route path="/settings/apps" element={<Apps />} />
-        <Route path="/settings/plans" element={<Plans />} />
-        <Route path="/settings/billing" element={<Billing />} />
-        <Route path="/settings/feedback" element={<Feedback />} />
-        <Route path="/utility/changelog" element={<Changelog />} />
-        <Route path="/utility/roadmap" element={<Roadmap />} />
-        <Route path="/utility/faqs" element={<Faqs />} />
-        <Route path="/utility/empty-state" element={<EmptyState />} />
-        <Route path="/utility/404" element={<PageNotFound />} />
-        <Route path="/utility/knowledge-base" element={<KnowledgeBase />} />
-        <Route path="/signin" element={<Signin />} />
-        <Route path="/signup" element={<Signup />} />
-        <Route path="/reset-password" element={<ResetPassword />} />
-        <Route path="/onboarding-01" element={<Onboarding01 />} />
-        <Route path="/onboarding-02" element={<Onboarding02 />} />
-        <Route path="/onboarding-03" element={<Onboarding03 />} />
-        <Route path="/onboarding-04" element={<Onboarding04 />} />
-        <Route path="/component/button" element={<ButtonPage />} />
-        <Route path="/component/form" element={<FormPage />} />
-        <Route path="/component/dropdown" element={<DropdownPage />} />
-        <Route path="/component/alert" element={<AlertPage />} />
-        <Route path="/component/modal" element={<ModalPage />} />
-        <Route path="/component/pagination" element={<PaginationPage />} />
-        <Route path="/component/tabs" element={<TabsPage />} />
-        <Route path="/component/breadcrumb" element={<BreadcrumbPage />} />
-        <Route path="/component/badge" element={<BadgePage />} />
-        <Route path="/component/avatar" element={<AvatarPage />} />
-        <Route path="/component/tooltip" element={<TooltipPage />} />
-        <Route path="/component/accordion" element={<AccordionPage />} />
-        <Route path="/component/icons" element={<IconsPage />} />
-        <Route path="/atcdashboard" element={<ATCDashboard />} />
-        <Route path="/upcomingorders" element={<UpcomingOrders />} />
-        <Route path="/missions" element={<Missions />} />
-        <Route path="/createmission" element={<CreateMission />} />
-        <Route path="/yourdrones" element={<YourDrones />} />
-        <Route path="/deliveryhistory" element={<DeliveryHistory />} />
-        <Route path="/dronehistory" element={<DroneHistory />} />
-        {/* <Route path="/community/upcoming-orders" element={<UpcomingOrders />} />  */}
-        <Route path="*" element={<PageNotFound />} />
-      </Routes>
+      <UserAuthContextProvider>
+        <Routes>
+          <Route exact path="/Dashboard" element={<DroneFeed />} />
+          <Route path="/analytics" element={<Analytics />} />
+          <Route path="/DroneFeed/fintech" element={<Fintech />} />
+          <Route path="/ecommerce/customers" element={<Customers />} />
+          <Route path="/ecommerce/orders" element={<Orders />} />
+          <Route path="/ecommerce/invoices" element={<Invoices />} />
+          <Route path="/ecommerce/shop" element={<Shop />} />
+          <Route path="/ecommerce/shop-2" element={<Shop2 />} />
+          <Route path="/ecommerce/product" element={<Product />} />
+          <Route path="/ecommerce/cart" element={<Cart />} />
+          <Route path="/ecommerce/cart-2" element={<Cart2 />} />
+          <Route path="/ecommerce/cart-3" element={<Cart3 />} />
+          <Route path="/ecommerce/pay" element={<Pay />} />
+          <Route path="/campaigns" element={<Campaigns />} />
+          <Route path="/community/users-tabs" element={<UsersTabs />} />
+          {/* <Route path="/community/upcoming-orders-tab" element={<UpcomingOrdersTabs/>} />  */}
+          <Route path="/community/users-tiles" element={<UsersTiles />} />
+          <Route path="/community/profile" element={<Profile />} />
+          <Route path="/community/feed" element={<Feed />} />
+          <Route path="/community/forum" element={<Forum />} />
+          <Route path="/community/forum-post" element={<ForumPost />} />
+          <Route path="/community/meetups" element={<Meetups />} />
+          <Route path="/community/meetups-post" element={<MeetupsPost />} />
+          <Route path="/finance/cards" element={<CreditCards />} />
+          <Route path="/finance/transactions" element={<Transactions />} />
+          <Route
+            path="/finance/transaction-details"
+            element={<TransactionDetails />}
+          />
+          <Route path="/job/job-listing" element={<JobListing />} />
+          <Route path="/job/job-post" element={<JobPost />} />
+          <Route path="/job/company-profile" element={<CompanyProfile />} />
+          <Route path="/messages" element={<Messages />} />
+          <Route path="/tasks/kanban" element={<TasksKanban />} />
+          <Route path="/tasks/list" element={<TasksList />} />
+          <Route path="/inbox" element={<Inbox />} />
+          <Route path="/calendar" element={<Calendar />} />
+          <Route path="/scribe" element={<Scribe />} />
+          <Route path="/newscribe" element={<NewScribe />} />
+          <Route path="/diagnosis" element={<Diagnosis />} />
+          <Route path="/his_dashboard" element={<HIS_Dashboard />} />
+          <Route
+            path="/"
+            element={
+              <ProtectedRoute>
+                <Maps />
+              </ProtectedRoute>
+            }
+          />
+          <Route path="/settings/account" element={<Account />} />
+          <Route path="/settings/notifications" element={<Notifications />} />
+          <Route path="/settings/apps" element={<Apps />} />
+          <Route path="/settings/plans" element={<Plans />} />
+          <Route path="/settings/billing" element={<Billing />} />
+          <Route path="/settings/feedback" element={<Feedback />} />
+          <Route path="/utility/changelog" element={<Changelog />} />
+          <Route path="/utility/roadmap" element={<Roadmap />} />
+          <Route path="/utility/faqs" element={<Faqs />} />
+          <Route path="/utility/empty-state" element={<EmptyState />} />
+          <Route path="/utility/404" element={<PageNotFound />} />
+          <Route path="/utility/knowledge-base" element={<KnowledgeBase />} />
+          <Route path="/signin" element={<Signin />} />
+          <Route path="/signup" element={<Signup />} />
+          <Route path="/reset-password" element={<ResetPassword />} />
+          <Route path="/onboarding-01" element={<Onboarding01 />} />
+          <Route path="/onboarding-02" element={<Onboarding02 />} />
+          <Route path="/onboarding-03" element={<Onboarding03 />} />
+          <Route path="/onboarding-04" element={<Onboarding04 />} />
+          <Route path="/component/button" element={<ButtonPage />} />
+          <Route path="/component/form" element={<FormPage />} />
+          <Route path="/component/dropdown" element={<DropdownPage />} />
+          <Route path="/component/alert" element={<AlertPage />} />
+          <Route path="/component/modal" element={<ModalPage />} />
+          <Route path="/component/pagination" element={<PaginationPage />} />
+          <Route path="/component/tabs" element={<TabsPage />} />
+          <Route path="/component/breadcrumb" element={<BreadcrumbPage />} />
+          <Route path="/component/badge" element={<BadgePage />} />
+          <Route path="/component/avatar" element={<AvatarPage />} />
+          <Route path="/component/tooltip" element={<TooltipPage />} />
+          <Route path="/component/accordion" element={<AccordionPage />} />
+          <Route path="/component/icons" element={<IconsPage />} />
+          <Route path="/atcdashboard" element={<ATCDashboard />} />
+          <Route path="/upcomingorders" element={<UpcomingOrders />} />
+          <Route path="/missions" element={<Missions />} />
+          <Route path="/createmission" element={<CreateMission />} />
+          <Route path="/yourdrones" element={<YourDrones />} />
+          <Route path="/deliveryhistory" element={<DeliveryHistory />} />
+          <Route path="/dronehistory" element={<DroneHistory />} />
+          {/* <Route path="/community/upcoming-orders" element={<UpcomingOrders />} />  */}
+          <Route path="*" element={<PageNotFound />} />
+        </Routes>
+      </UserAuthContextProvider>
     </>
   );
 }
