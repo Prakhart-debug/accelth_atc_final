@@ -41,7 +41,7 @@ const Signin = () => {
     }
   };
   return (
-    <main className="bg-white">
+    <main className="bg-gray-900">
       <div className="relative md:flex">
         {/* Content */}
         <div className="md:w-1/2">
@@ -116,19 +116,14 @@ const Signin = () => {
                   </span>
                 </div>
               )}
-              <h1 className="text-3xl text-slate-800 font-bold mb-6">
+              <h1 className="h1 font-uncut-sans text-white">
                 Welcome back!
               </h1>
               {/* Form */}
               <form onSubmit={handleSignin}>
                 <div className="space-y-4 ">
                   <div>
-                    <label
-                      className="block text-sm font-medium mb-1 max-w-sm mx-auto"
-                      htmlFor="email"
-                    >
-                      Email Address
-                    </label>
+                  <label className="block text-sm text-gray-400 font-medium mb-1 mt-4" htmlFor="email">Email</label>
                     <input
                       id="email"
                       type="email"
@@ -140,12 +135,15 @@ const Signin = () => {
                     />
                   </div>
                   <div>
-                    <label
-                      className="block text-sm font-medium mb-1"
-                      htmlFor="password"
+                    <div className="flex justify-between">
+                      <label className="block text-sm text-gray-400 font-medium mb-1" htmlFor="password">Password</label>
+                        <Link
+                      className="text-sm font-medium text-blue-500 hover:text-blue-400 ml-2"
+                      to="/reset-password"
                     >
-                      Password
-                    </label>
+                      Forgot Password?
+                    </Link>
+                    </div>
                     <input
                       id="password"
                       className="form-input w-full"
@@ -156,26 +154,22 @@ const Signin = () => {
                       onChange={(e) => setPassword(e.target.value)}
                       required
                     />
+              
                   </div>
                 </div>
-                <div className="flex items-center justify-between mt-6">
-                  <div className="mr-1">
-                    <Link
-                      className="text-sm underline hover:no-underline"
-                      to="/reset-password"
+                <div className="flex flex-wrap -mx-3 mt-6">
+                  <div className="w-full px-3">
+                    <button
+                      className="btn mb-2 text-white bg-gradient-to-t from-blue-600 to-blue-400 hover:to-blue-500 w-full shadow-lg group" to="/"
                     >
-                      Forgot Password?
-                    </Link>
+                      <span className="flex-auto pl-16 pr-8 -ml-16">
+                        Sign In
+                      </span>
+                    </button>
                   </div>
-                  <button
-                    className="btn bg-indigo-500 hover:bg-indigo-600 text-white ml-3"
-                    to="/"
-                  >
-                    Sign In
-                  </button>
                 </div>
               </form>
-              <form className="mt-8">
+              <form className="mt-2">
                 {/* <div className="flex flex-wrap -mx-3 mb-3">
                   <div className="w-full px-3">
                     <button className="btn px-0 text-white bg-gray-900 hover:bg-gray-800 w-full relative flex items-center">
@@ -192,11 +186,16 @@ const Signin = () => {
                     </button>
                   </div>
                 </div> */}
+                <div className="flex items-center my-6">
+                    <div className="border-t border-gray-800 grow mr-3" aria-hidden="true" />
+                    <div className="text-sm text-gray-400 italic">Or</div>
+                    <div className="border-t border-gray-800 grow ml-3" aria-hidden="true" />
+              </div>
                 <div className="flex flex-wrap -mx-3">
                   <div className="w-full px-3">
                     <button
                       onClick={handleGoogleSignIn}
-                      className="btn px-0 text-white bg-red-500 hover:bg-red-700 w-full relative flex items-center"
+                      className="btn text-white bg-gradient-to-t from-pink-500 to-pink-400 hover:to-pink-500 w-full relative flex after:flex-1"
                     >
                       <svg
                         className="w-4 h-4 fill-current text-white opacity-75 flex-shrink-0 mx-4"
@@ -205,7 +204,7 @@ const Signin = () => {
                       >
                         <path d="M7.9 7v2.4H12c-.2 1-1.2 3-4 3-2.4 0-4.3-2-4.3-4.4 0-2.4 2-4.4 4.3-4.4 1.4 0 2.3.6 2.8 1.1l1.9-1.8C11.5 1.7 9.9 1 8 1 4.1 1 1 4.1 1 8s3.1 7 7 7c4 0 6.7-2.8 6.7-6.8 0-.5 0-.8-.1-1.2H7.9z" />
                       </svg>
-                      <span className="flex-auto pl-16 pr-8 -ml-16">
+                      <span className="flex-auto text-pink pl-16 pr-8 -ml-16">
                         Continue with Google
                       </span>
                     </button>
@@ -214,30 +213,16 @@ const Signin = () => {
               </form>
               {/* Footer */}
               <div className="pt-5 mt-6 border-t border-slate-200">
-                <div className="text-sm">
+                <div className="text-sm text-gray-400">
                   Don’t you have an account?{" "}
                   <Link
-                    className="font-medium text-indigo-500 hover:text-indigo-600"
+                    className="font-medium text-blue-500 hover:text-blue-400"
                     to="/signup"
                   >
                     Sign Up
                   </Link>
                 </div>
-                {/* Warning */}
-                <div className="mt-5">
-                  <div className="bg-amber-100 text-amber-600 px-3 py-2 rounded">
-                    <svg
-                      className="inline w-3 h-3 shrink-0 fill-current mr-2"
-                      viewBox="0 0 12 12"
-                    >
-                      <path d="M10.28 1.28L3.989 7.575 1.695 5.28A1 1 0 00.28 6.695l3 3a1 1 0 001.414 0l7-7A1 1 0 0010.28 1.28z" />
-                    </svg>
-                    <span className="text-sm">
-                      To support you during the pandemic super pro features are
-                      free until March 31st.
-                    </span>
-                  </div>
-                </div>
+                
               </div>
             </div>
           </div>
@@ -268,4 +253,4 @@ const Signin = () => {
   );
 };
 
-export default Signin;
+export default Signin;

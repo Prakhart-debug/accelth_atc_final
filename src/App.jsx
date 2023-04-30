@@ -78,11 +78,12 @@ import AccordionPage from "./pages/component/AccordionPage";
 import IconsPage from "./pages/component/IconsPage";
 import ATCDashboard from "./pages/ATCdashboard";
 import UpcomingOrders from "./pages/UpcomingOrder";
-import Missions from "./pages/Missions";
+// import Missions from "./pages/Missions";
 import DeliveryHistory from "./pages/DeliveryHistory";
 import CreateMission from "./pages/CreateMission";
 import YourDrones from "./pages/YourDrones";
 import DroneHistory from "./pages/DroneHistory";
+import DroneMissions from "./pages/DroneMissions";
 import ProtectedRoute from "./pages/ProtectedRoute";
 import { UserAuthContextProvider } from "./context/UserAuthContext";
 
@@ -185,11 +186,12 @@ function App() {
           <Route path="/component/icons" element={<IconsPage />} />
           <Route path="/atcdashboard" element={<ATCDashboard />} />
           <Route path="/upcomingorders" element={<UpcomingOrders />} />
-          <Route path="/missions" element={<Missions />} />
+          {/* <Route path="/missions" element={<Missions />} /> */}
           <Route path="/createmission" element={<CreateMission />} />
           <Route path="/yourdrones" element={<YourDrones />} />
           <Route path="/deliveryhistory" element={<DeliveryHistory />} />
           <Route path="/dronehistory" element={<DroneHistory />} />
+          <Route path="/dronemissions" element={<DroneMissions />} />
           {/* <Route path="/community/upcoming-orders" element={<UpcomingOrders />} />  */}
           <Route path="*" element={<PageNotFound />} />
         </Routes>

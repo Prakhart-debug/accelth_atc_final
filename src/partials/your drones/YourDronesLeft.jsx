@@ -3,13 +3,12 @@ import React, { useState } from "react";
 import Box from '@mui/material/Box';
 import Slider from '@mui/material/Slider';
 import SearchForm from '../../partials/actions/SearchForm';
-import MyModal from "./MyModal";
+
 
 
 function YourDronesLeft() {
-    const [category, setCategory] = useState("1");
-    const [showMyModal, setShowMyModal] = useState(false)
-    const handleOnClose = () => setShowMyModal(false)
+  const [open, setOpen] = useState(false);
+  const [open1, setOpen1] = useState(false);
 
   return (
     <div className="w-full hidden xl:block xl:w-72">
@@ -36,7 +35,16 @@ function YourDronesLeft() {
                 }`}
                 href="#0"
               >
-                <h2 className="text-white text-xl">Drone 1</h2>
+                <button className='w-full l-4 btn bg-gray-500 hover:bg-gray-600 text-white rounded-full mb-3'
+               aria-expanded={open}
+               onClick={() => setOpen(!open)}
+               >
+                <p className="text-white text-l mr-10">Drone 1</p>
+            <svg className={`w-6 h-6 shrink-0 ml-8 -mr-5 fill-current text-slate-900 group-hover:text-slate-900 ml-3 ${open && 'rotate-180'}`} viewBox="0 0 32 32">
+          <path d="M16 20l-5.4-5.4 1.4-1.4 4 4 4-4 1.4 1.4z" />
+        </svg>
+            </button>
+
 
                 <p className="text-white text-sm mt-2">Model No: #654341-039</p>
                 <p className="text-white text-sm">Device Id: 4398ety56</p>
@@ -52,11 +60,12 @@ function YourDronesLeft() {
                             </button>
                           </div>
                 </div>
+                
 
                 <div className="flex justify-between items-center mt-4">
                           <div className="grow flex space-x-5">
                             <button className="inline-flex items-center text-sm font-medium text-slate-600 hover:text-slate-700">
-                            <svg className="w-4 h-5 mr-2" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg" fill="#5C6BC0" class="bi bi-triangle-half" stroke="#5C6BC0"><g id="SVGRepo_bgCarrier" stroke-width="0"></g><g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g><g id="SVGRepo_iconCarrier"> <path d="M8.065 2.016A.13.13 0 0 0 8.002 2v11.983l6.856.017a.12.12 0 0 0 .066-.017.162.162 0 0 0 .054-.06.176.176 0 0 0-.002-.183L8.12 2.073a.146.146 0 0 0-.054-.057zm-1.043-.45a1.13 1.13 0 0 1 1.96 0l6.856 11.667c.458.778-.091 1.767-.98 1.767H1.146c-.889 0-1.437-.99-.98-1.767L7.022 1.566z"></path> </g></svg>
+                            <svg className="w-4 h-4 mr-2" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg" fill="#5C6BC0" class="bi bi-triangle-half" stroke="#5C6BC0"><g id="SVGRepo_bgCarrier" stroke-width="0"></g><g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g><g id="SVGRepo_iconCarrier"> <path d="M8.065 2.016A.13.13 0 0 0 8.002 2v11.983l6.856.017a.12.12 0 0 0 .066-.017.162.162 0 0 0 .054-.06.176.176 0 0 0-.002-.183L8.12 2.073a.146.146 0 0 0-.054-.057zm-1.043-.45a1.13 1.13 0 0 1 1.96 0l6.856 11.667c.458.778-.091 1.767-.98 1.767H1.146c-.889 0-1.437-.99-.98-1.767L7.022 1.566z"></path> </g></svg>
                               <span className="text-white">30.00 ms</span>
                             </button>
                             <button className="inline-flex items-center text-sm font-medium text-slate-600 hover:text-slate-700">
@@ -65,6 +74,54 @@ function YourDronesLeft() {
                             </button>
                           </div>
                 </div>
+
+                <div className={`text-sm ${!open && 'hidden'}`}>
+            <div className="flex justify-between items-center mt-4">
+                          <div className="grow flex space-x-5">
+                            <span className="text-xs text-white">Latency : 257 ms</span>
+                            <span className="text-xs text-white">Altitude : 30m</span>
+                          </div>
+                </div>
+                <div className="flex justify-between items-center mt-4">
+                          <div className="grow flex space-x-5">
+                            <span className="text-xs text-white">Horizontal: 0.00ms</span>
+                            <span className="text-xs text-white">Vertical: 0.00ms</span>
+                          </div>
+                </div>
+                <div className="flex justify-between items-center mt-4">
+                          <div className="grow flex space-x-5">
+                            <span className="text-xs text-white">Latitude: 18.439</span>
+                            <span className="text-xs text-white">Longitude: 73.484</span>
+                          </div>
+                </div> 
+                <div className="flex justify-between items-center mt-4">
+                          <div className="grow flex space-x-5">
+                            <span className="text-xs text-white">GPS: 15</span>
+                            <span className="text-xs text-white">Status: BUSY</span>
+                          </div>
+                </div>
+                <div
+              className="max-w-xs mx-auto sm:max-w-none mt-5 mb-2 sm:flex sm:justify-center space-y-4 sm:space-y-0 sm:space-x-4"
+            >
+              <div>
+                <a
+                  className="btn text-white bg-gradient-to-t from-indigo-600 to-indigo-600 rounded-full hover:to-blue-500 w-full shadow-lg group"
+                  href="#0"
+                >
+                  Settings{" "}
+                  <span className="tracking-normal text-blue-200 group-hover:translate-x-0.5 transition-transform duration-150 ease-in-out ml-1"></span>
+                </a>
+              </div>
+              <div>
+                <a
+                  className="btn text-gray-300 bg-gradient-to-t from-gray-800 to-gray-700 hover:to-gray-800 w-full rounded-full shadow-lg"
+                  href="#0"
+                >
+                  Location
+                </a>
+              </div>
+            </div> 
+            </div>
 
               </a>
               
@@ -75,7 +132,16 @@ function YourDronesLeft() {
                 }`}
                 href="#0"
               >
-                <h2 className="text-white text-xl">Drone 1</h2>
+                <button className='w-full l-4 btn bg-gray-500 hover:bg-gray-600 text-white rounded-full mb-3'
+               aria-expanded={open}
+               onClick={() => setOpen1(!open1)}
+               >
+                <p className="text-white text-l mr-10">Drone 1</p>
+            <svg className={`w-6 h-6 shrink-0 ml-8 -mr-5 fill-current text-slate-900 group-hover:text-slate-900 ml-3 ${open && 'rotate-180'}`} viewBox="0 0 32 32">
+          <path d="M16 20l-5.4-5.4 1.4-1.4 4 4 4-4 1.4 1.4z" />
+        </svg>
+            </button>
+
 
                 <p className="text-white text-sm mt-2">Model No: #654341-039</p>
                 <p className="text-white text-sm">Device Id: 4398ety56</p>
@@ -91,11 +157,12 @@ function YourDronesLeft() {
                             </button>
                           </div>
                 </div>
+                
 
                 <div className="flex justify-between items-center mt-4">
                           <div className="grow flex space-x-5">
                             <button className="inline-flex items-center text-sm font-medium text-slate-600 hover:text-slate-700">
-                            <svg className="w-4 h-5 mr-2" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg" fill="#5C6BC0" class="bi bi-triangle-half" stroke="#5C6BC0"><g id="SVGRepo_bgCarrier" stroke-width="0"></g><g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g><g id="SVGRepo_iconCarrier"> <path d="M8.065 2.016A.13.13 0 0 0 8.002 2v11.983l6.856.017a.12.12 0 0 0 .066-.017.162.162 0 0 0 .054-.06.176.176 0 0 0-.002-.183L8.12 2.073a.146.146 0 0 0-.054-.057zm-1.043-.45a1.13 1.13 0 0 1 1.96 0l6.856 11.667c.458.778-.091 1.767-.98 1.767H1.146c-.889 0-1.437-.99-.98-1.767L7.022 1.566z"></path> </g></svg>
+                            <svg className="w-4 h-4 mr-2" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg" fill="#5C6BC0" class="bi bi-triangle-half" stroke="#5C6BC0"><g id="SVGRepo_bgCarrier" stroke-width="0"></g><g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g><g id="SVGRepo_iconCarrier"> <path d="M8.065 2.016A.13.13 0 0 0 8.002 2v11.983l6.856.017a.12.12 0 0 0 .066-.017.162.162 0 0 0 .054-.06.176.176 0 0 0-.002-.183L8.12 2.073a.146.146 0 0 0-.054-.057zm-1.043-.45a1.13 1.13 0 0 1 1.96 0l6.856 11.667c.458.778-.091 1.767-.98 1.767H1.146c-.889 0-1.437-.99-.98-1.767L7.022 1.566z"></path> </g></svg>
                               <span className="text-white">30.00 ms</span>
                             </button>
                             <button className="inline-flex items-center text-sm font-medium text-slate-600 hover:text-slate-700">
@@ -105,13 +172,59 @@ function YourDronesLeft() {
                           </div>
                 </div>
 
+                <div className={`text-sm ${!open1 && 'hidden'}`}>
+            <div className="flex justify-between items-center mt-4">
+                          <div className="grow flex space-x-5">
+                            <span className="text-xs text-white">Latency : 257 ms</span>
+                            <span className="text-xs text-white">Altitude : 30m</span>
+                          </div>
+                </div>
+                <div className="flex justify-between items-center mt-4">
+                          <div className="grow flex space-x-5">
+                            <span className="text-xs text-white">Horizontal: 0.00ms</span>
+                            <span className="text-xs text-white">Vertical: 0.00ms</span>
+                          </div>
+                </div>
+                <div className="flex justify-between items-center mt-4">
+                          <div className="grow flex space-x-5">
+                            <span className="text-xs text-white">Latitude: 18.439</span>
+                            <span className="text-xs text-white">Longitude: 73.484</span>
+                          </div>
+                </div> 
+                <div className="flex justify-between items-center mt-4">
+                          <div className="grow flex space-x-5">
+                            <span className="text-xs text-white">GPS: 15</span>
+                            <span className="text-xs text-white">Status: BUSY</span>
+                          </div>
+                </div>
+                <div
+              className="max-w-xs mx-auto sm:max-w-none mt-5 mb-2 sm:flex sm:justify-center space-y-4 sm:space-y-0 sm:space-x-4"
+            >
+              <div>
+                <a
+                  className="btn text-white bg-gradient-to-t from-indigo-600 to-indigo-600 rounded-full hover:to-blue-500 w-full shadow-lg group"
+                  href="#0"
+                >
+                  Settings{" "}
+                  <span className="tracking-normal text-blue-200 group-hover:translate-x-0.5 transition-transform duration-150 ease-in-out ml-1"></span>
+                </a>
+              </div>
+              <div>
+                <a
+                  className="btn text-gray-300 bg-gradient-to-t from-gray-800 to-gray-700 hover:to-gray-800 w-full rounded-full shadow-lg"
+                  href="#0"
+                >
+                  Location
+                </a>
+              </div>
+            </div> 
+            </div>
+
               </a>
               
             </div>
             
         </div> 
-        
-        <MyModal onClose={handleOnClose} visible={showMyModal} />
       </div>
 
   );

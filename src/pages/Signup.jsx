@@ -26,7 +26,7 @@ const Signup = () => {
     }
   };
   return (
-    <main className="bg-white">
+    <main className="bg-gray-900">
       <div className="relative md:flex">
         {/* Content */}
         <div className="md:w-1/2">
@@ -88,18 +88,18 @@ const Signup = () => {
                   <span className="absolute top-0 bottom-0 right-0 px-4 py-3"></span>
                 </div>
               )}
-              <h1 className="text-3xl text-slate-800 font-bold mb-6">
-                Create your Account
+              <h1 className="h1 text-white font-bold mb-6">
+                Sign Up 
               </h1>
               {/* Form */}
               <form onSubmit={handleSignup}>
                 <div className="space-y-4">
                   <div>
                     <label
-                      className="block text-sm font-medium mb-1"
+                      className="block text-sm text-white font-medium mb-1"
                       htmlFor="email"
                     >
-                      Email Address <span className="text-rose-500">*</span>
+                      Email<span className="text-rose-500">*</span>
                     </label>
                     <input
                       id="email"
@@ -113,7 +113,7 @@ const Signup = () => {
                   </div>
                   <div>
                     <label
-                      className="block text-sm font-medium mb-1"
+                      className="block text-sm font-medium text-white mb-1"
                       htmlFor="name"
                     >
                       Full Name <span className="text-rose-500">*</span>
@@ -130,7 +130,7 @@ const Signup = () => {
                   </div>
                   <div>
                     <label
-                      className="block text-sm font-medium mb-1"
+                      className="block text-sm font-medium text-white mb-1"
                       htmlFor="role"
                     >
                       Your Role <span className="text-rose-500">*</span>
@@ -143,7 +143,7 @@ const Signup = () => {
                   </div>
                   <div>
                     <label
-                      className="block text-sm font-medium mb-1"
+                      className="block text-sm text-white font-medium mb-1"
                       htmlFor="password"
                     >
                       Password
@@ -169,15 +169,15 @@ const Signup = () => {
                       </span>
                     </label>
                   </div>
-                  <button className="btn bg-indigo-500 hover:bg-indigo-600 text-white ml-3 whitespace-nowrap">
+                  <button className="btn text-white bg-gradient-to-t from-blue-600 to-blue-400 hover:to-blue-500 shadow-lg group">
                     Sign Up
                   </button>
                 </div>
               </form>
               {/* Footer */}
               <div className="pt-5 mt-6 border-t border-slate-200">
-                <div className="text-sm">
-                  Have an account?{" "}
+                <div className="text-sm text-white">
+                 Already Have an account?{" "}
                   <Link
                     className="font-medium text-indigo-500 hover:text-indigo-600"
                     to="/signin"

@@ -32,7 +32,7 @@ function ResetPassword() {
   };
 
   return (
-    <main className="bg-white">
+    <main className="bg-gray-900">
       <div className="relative md:flex">
         {/* Content */}
         <div className="md:w-1/2">
@@ -85,9 +85,10 @@ function ResetPassword() {
             </div>
 
             <div className="max-w-sm mx-auto px-4 py-8">
-              <h1 className="text-3xl text-slate-800 font-bold mb-6">
+              <h1 className="text-3xl text-white font-bold mb-6">
                 Reset your Password
               </h1>
+              <p className="text-gray-400">Enter your email address. If an account exists, you’ll receive an email with a password reset link soon.</p>
               {error && (
                 <div
                   className="max-w-sm mx-auto bg-red-100 text-red-600 px-3 py-2 rounded relative mb-8"
@@ -112,13 +113,13 @@ function ResetPassword() {
               )}
               {/* Form */}
               <form onSubmit={handleReset}>
-                <div className="space-y-4">
+                <div className="space-y-4 mt-8">
                   <div>
                     <label
-                      className="block text-sm font-medium mb-1"
+                      className="block text-sm font-medium mb-1 text-white"
                       htmlFor="email"
                     >
-                      Email Address <span className="text-rose-500">*</span>
+                      Email<span className="text-rose-500">*</span>
                     </label>
                     <input
                       id="email"
