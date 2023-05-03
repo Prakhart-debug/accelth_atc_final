@@ -1,19 +1,18 @@
-import React, { useState } from 'react';
-import { Link } from 'react-router-dom';
+import React, { useState } from "react";
+import { Link } from "react-router-dom";
 
-import Sidebar from '../partials/Sidebar';
-import Header from '../partials/Header';
-
-import YourDronesLeft from '../partials/your drones/YourDronesLeft';
-import YourDronesRight from '../partials/your drones/YourDronesRight';
+import Sidebar from "../partials/Sidebar";
+import Header from "../partials/Header";
+import SettingsModal from "../partials/your drones/SettingsModal";
+import YourDronesLeft from "../partials/your drones/YourDronesLeft";
+import YourDronesRight from "../partials/your drones/YourDronesRight";
 
 function YourDrones() {
-
   const [sidebarOpen, setSidebarOpen] = useState(false);
+  const [settingsModalOpen, setSettingsModalOpen] = useState(false);
 
   return (
     <div className="flex h-screen overflow-hidden">
-      
       {/* Sidebar */}
       <Sidebar sidebarOpen={sidebarOpen} setSidebarOpen={setSidebarOpen} />
 
@@ -24,10 +23,18 @@ function YourDrones() {
 
         <main>
           <div className="relative flex">
-
-            <YourDronesLeft/>
-            <YourDronesRight/>
-
+            <YourDronesLeft
+              settingsModalOpen={settingsModalOpen}
+              setSettingsModalOpen={setSettingsModalOpen}
+            />
+            <YourDronesRight
+              settingsModalOpen={settingsModalOpen}
+              setSettingsModalOpen={setSettingsModalOpen}
+            />
+            {/* <SettingsModal
+              settingsModalOpen={settingsModalOpen}
+              setSettingsModalOpen={setSettingsModalOpen}
+            /> */}
           </div>
         </main>
       </div>
