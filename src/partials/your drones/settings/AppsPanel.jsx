@@ -371,4 +371,4 @@ function AppsPanel() {
   );
 }
 
-export default AppsPanel;
+export default AppsPanel;

@@ -64,7 +64,7 @@ function Sidebar({ sidebarOpen, setSidebarOpen }) {
       <div
         id="sidebar"
         ref={sidebar}
-        className={`flex flex-col absolute z-40 left-0 top-0 lg:static lg:left-auto lg:top-auto lg:translate-x-0 h-screen overflow-y-scroll lg:overflow-y-auto no-scrollbar w-64 lg:w-20 lg:sidebar-expanded:!w-64  shrink-0 bg-slate-800 p-4 transition-all duration-200 ease-in-out ${
+        className={`flex flex-col absolute z-40 left-0 top-0 lg:static lg:left-auto lg:top-auto lg:translate-x-0 h-screen overflow-y-scroll lg:overflow-y-auto no-scrollbar w-64 lg:w-20 lg:sidebar-expanded:!w-64  shrink-0 bg-[#1C1B1F] p-4 transition-all duration-200 ease-in-out ${
           // className={`flex flex-col absolute z-40 left-0 top-0 lg:static lg:left-auto lg:top-auto lg:translate-x-0 h-screen overflow-y-scroll lg:overflow-y-auto no-scrollbar w-64 lg:w-20 lg:sidebar-expanded:!w-64 2xl:!w-64 shrink-0 bg-slate-800 p-4 transition-all duration-200 ease-in-out ${
           sidebarOpen ? "translate-x-0" : "-translate-x-64"
         }`}
@@ -166,7 +166,7 @@ function Sidebar({ sidebarOpen, setSidebarOpen }) {
                       <path
                         className={`fill-current ${
                           pathname === "/"
-                            ? "text-indigo-500"
+                            ? "text-[#00FFFF]"
                             : "text-slate-600"
                         }`}
                         d="M1 3h22v20H1z"
@@ -180,7 +180,7 @@ function Sidebar({ sidebarOpen, setSidebarOpen }) {
                         d="M21 3h2v4H1V3h2V1h4v2h10V1h4v2Z"
                       />
                     </svg>
-                    <span className="text-sm font-medium ml-3 lg:opacity-0 lg:sidebar-expanded:opacity-100 2xl:opacity-100 duration-200">
+                    <span className="text-md font-['Open_Sans'] font-medium ml-3 lg:opacity-0 lg:sidebar-expanded:opacity-100 2xl:opacity-100 duration-200">
                       Maps
                     </span>
                   </div>
@@ -207,7 +207,7 @@ function Sidebar({ sidebarOpen, setSidebarOpen }) {
                       <path
                         className={`fill-current ${
                           pathname === "/atcdashboard"
-                            ? "text-indigo-500"
+                            ? "text-[#00FFFF]"
                             : "text-slate-600"
                         }`}
                         d="M1 3h22v20H1z"
@@ -221,7 +221,7 @@ function Sidebar({ sidebarOpen, setSidebarOpen }) {
                         d="M21 3h2v4H1V3h2V1h4v2h10V1h4v2Z"
                       />
                     </svg>
-                    <span className="text-sm font-medium ml-3 lg:opacity-0 lg:sidebar-expanded:opacity-100 2xl:opacity-100 duration-200">
+                    <span className="text-md font-['Open_Sans'] font-medium ml-3 lg:opacity-0 lg:sidebar-expanded:opacity-100 2xl:opacity-100 duration-200">
                       ATC-Dashboard
                     </span>
                   </div>
@@ -247,7 +247,7 @@ function Sidebar({ sidebarOpen, setSidebarOpen }) {
                       <path
                         className={`fill-current ${
                           pathname.includes("upcomingorders")
-                            ? "text-indigo-500"
+                            ? "text-[#00FFFF]"
                             : "text-slate-600"
                         }`}
                         d="M1 3h22v20H1z"
@@ -261,7 +261,7 @@ function Sidebar({ sidebarOpen, setSidebarOpen }) {
                         d="M21 3h2v4H1V3h2V1h4v2h10V1h4v2Z"
                       />
                     </svg>
-                    <span className="text-sm font-medium ml-3 lg:opacity-0 lg:sidebar-expanded:opacity-100 2xl:opacity-100 duration-200">
+                    <span className="text-md font-['Open_Sans'] font-medium ml-3 lg:opacity-0 lg:sidebar-expanded:opacity-100 2xl:opacity-100 duration-200">
                       Upcoming Orders
                     </span>
                   </div>
@@ -288,7 +288,7 @@ function Sidebar({ sidebarOpen, setSidebarOpen }) {
                       <path
                         className={`fill-current ${
                           pathname.includes("yourdrones")
-                            ? "text-indigo-500"
+                            ? "text-[#00FFFF]"
                             : "text-slate-600"
                         }`}
                         d="M1 3h22v20H1z"
@@ -302,7 +302,7 @@ function Sidebar({ sidebarOpen, setSidebarOpen }) {
                         d="M21 3h2v4H1V3h2V1h4v2h10V1h4v2Z"
                       />
                     </svg>
-                    <span className="text-sm font-medium ml-3 lg:opacity-0 lg:sidebar-expanded:opacity-100 2xl:opacity-100 duration-200">
+                    <span className="text-md font-['Open_Sans'] font-medium ml-3 lg:opacity-0 lg:sidebar-expanded:opacity-100 2xl:opacity-100 duration-200">
                       Your Drones
                     </span>
                   </div>
@@ -329,7 +329,7 @@ function Sidebar({ sidebarOpen, setSidebarOpen }) {
                       <path
                         className={`fill-current ${
                           pathname.includes("dronemissions")
-                            ? "text-indigo-500"
+                            ? "text-[#00FFFF]"
                             : "text-slate-600"
                         }`}
                         d="M1 3h22v20H1z"
@@ -343,7 +343,7 @@ function Sidebar({ sidebarOpen, setSidebarOpen }) {
                         d="M21 3h2v4H1V3h2V1h4v2h10V1h4v2Z"
                       />
                     </svg>
-                    <span className="text-sm font-medium ml-3 lg:opacity-0 lg:sidebar-expanded:opacity-100 2xl:opacity-100 duration-200">
+                    <span className="text-md font-['Open_Sans'] font-medium ml-3 lg:opacity-0 lg:sidebar-expanded:opacity-100 2xl:opacity-100 duration-200">
                       Drone Missions
                     </span>
                   </div>
@@ -411,7 +411,7 @@ function Sidebar({ sidebarOpen, setSidebarOpen }) {
                       <path
                         className={`fill-current ${
                           pathname.includes("deliveryhistory")
-                            ? "text-indigo-500"
+                            ? "text-[#00FFFF]"
                             : "text-slate-600"
                         }`}
                         d="M1 3h22v20H1z"
@@ -425,7 +425,7 @@ function Sidebar({ sidebarOpen, setSidebarOpen }) {
                         d="M21 3h2v4H1V3h2V1h4v2h10V1h4v2Z"
                       />
                     </svg>
-                    <span className="text-sm font-medium ml-3 lg:opacity-0 lg:sidebar-expanded:opacity-100 2xl:opacity-100 duration-200">
+                    <span className="text-md font-['Open_Sans'] font-medium ml-3 lg:opacity-0 lg:sidebar-expanded:opacity-100 2xl:opacity-100 duration-200">
                       Delivery History
                     </span>
                   </div>
@@ -452,7 +452,7 @@ function Sidebar({ sidebarOpen, setSidebarOpen }) {
                       <path
                         className={`fill-current ${
                           pathname.includes("dronehistory")
-                            ? "text-indigo-500"
+                            ? "text-[#00FFFF]"
                             : "text-slate-600"
                         }`}
                         d="M1 3h22v20H1z"
@@ -466,7 +466,7 @@ function Sidebar({ sidebarOpen, setSidebarOpen }) {
                         d="M21 3h2v4H1V3h2V1h4v2h10V1h4v2Z"
                       />
                     </svg>
-                    <span className="text-sm font-medium ml-3 lg:opacity-0 lg:sidebar-expanded:opacity-100 2xl:opacity-100 duration-200">
+                    <span className="text-md font-['Open_Sans'] font-medium ml-3 lg:opacity-0 lg:sidebar-expanded:opacity-100 2xl:opacity-100 duration-200">
                       Drone History
                     </span>
                   </div>
@@ -532,7 +532,7 @@ function Sidebar({ sidebarOpen, setSidebarOpen }) {
                                 d="M19.707 9.292a3.012 3.012 0 00-1.415 1.415L13.286 5.7c-.4.195-.84.298-1.286.3a3 3 0 113-3 2.969 2.969 0 01-.3 1.286l5.007 5.006z"
                               />
                             </svg>
-                            <span className="text-sm font-medium ml-3 lg:opacity-0 lg:sidebar-expanded:opacity-100 2xl:opacity-100 duration-200">
+                            <span className="text-md font-['Open_Sans'] font-medium ml-3 lg:opacity-0 lg:sidebar-expanded:opacity-100 2xl:opacity-100 duration-200">
                               Settings
                             </span>
                           </div>
@@ -562,7 +562,7 @@ function Sidebar({ sidebarOpen, setSidebarOpen }) {
                                   : "text-slate-400 hover:text-slate-200")
                               }
                             >
-                              <span className="text-sm font-medium lg:opacity-0 lg:sidebar-expanded:opacity-100 2xl:opacity-100 duration-200">
+                              <span className="text-md font-['Open_Sans'] font-medium lg:opacity-0 lg:sidebar-expanded:opacity-100 2xl:opacity-100 duration-200">
                                 My Account
                               </span>
                             </NavLink>
@@ -578,7 +578,7 @@ function Sidebar({ sidebarOpen, setSidebarOpen }) {
                                   : "text-slate-400 hover:text-slate-200")
                               }
                             >
-                              <span className="text-sm font-medium lg:opacity-0 lg:sidebar-expanded:opacity-100 2xl:opacity-100 duration-200">
+                              <span className="text-md font-['Open_Sans'] font-medium lg:opacity-0 lg:sidebar-expanded:opacity-100 2xl:opacity-100 duration-200">
                                 My Notifications
                               </span>
                             </NavLink>
@@ -594,7 +594,7 @@ function Sidebar({ sidebarOpen, setSidebarOpen }) {
                                   : "text-slate-400 hover:text-slate-200")
                               }
                             >
-                              <span className="text-sm font-medium lg:opacity-0 lg:sidebar-expanded:opacity-100 2xl:opacity-100 duration-200">
+                              <span className="text-md font-['Open_Sans'] font-medium lg:opacity-0 lg:sidebar-expanded:opacity-100 2xl:opacity-100 duration-200">
                                 Connected Apps
                               </span>
                             </NavLink>
@@ -610,7 +610,7 @@ function Sidebar({ sidebarOpen, setSidebarOpen }) {
                                   : "text-slate-400 hover:text-slate-200")
                               }
                             >
-                              <span className="text-sm font-medium lg:opacity-0 lg:sidebar-expanded:opacity-100 2xl:opacity-100 duration-200">
+                              <span className="text-md font-['Open_Sans'] font-medium lg:opacity-0 lg:sidebar-expanded:opacity-100 2xl:opacity-100 duration-200">
                                 Plans
                               </span>
                             </NavLink>
@@ -626,7 +626,7 @@ function Sidebar({ sidebarOpen, setSidebarOpen }) {
                                   : "text-slate-400 hover:text-slate-200")
                               }
                             >
-                              <span className="text-sm font-medium lg:opacity-0 lg:sidebar-expanded:opacity-100 2xl:opacity-100 duration-200">
+                              <span className="text-md font-['Open_Sans'] font-medium lg:opacity-0 lg:sidebar-expanded:opacity-100 2xl:opacity-100 duration-200">
                                 Billing & Invoices
                               </span>
                             </NavLink>
@@ -642,7 +642,7 @@ function Sidebar({ sidebarOpen, setSidebarOpen }) {
                                   : "text-slate-400 hover:text-slate-200")
                               }
                             >
-                              <span className="text-sm font-medium lg:opacity-0 lg:sidebar-expanded:opacity-100 2xl:opacity-100 duration-200">
+                              <span className="text-md font-['Open_Sans'] font-medium lg:opacity-0 lg:sidebar-expanded:opacity-100 2xl:opacity-100 duration-200">
                                 Give Feedback
                               </span>
                             </NavLink>
@@ -719,7 +719,7 @@ function Sidebar({ sidebarOpen, setSidebarOpen }) {
                                 r="4.5"
                               />
                             </svg>
-                            <span className="text-sm font-medium ml-3 lg:opacity-0 lg:sidebar-expanded:opacity-100 2xl:opacity-100 duration-200">
+                            <span className="text-md font-['Open_Sans'] font-medium ml-3 lg:opacity-0 lg:sidebar-expanded:opacity-100 2xl:opacity-100 duration-200">
                               Utility
                             </span>
                           </div>

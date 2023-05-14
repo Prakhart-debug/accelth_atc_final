@@ -141,17 +141,17 @@ function DeliveryTable({
     }, [isCheck]);
 
     return (
-        <div className="bg-white shadow-lg rounded-sm border border-slate-200 relative">
+        <div className="bg-[#1c1b1f] shadow-lg rounded-sm border border-slate-200 relative">
             <header className="px-5 py-4">
-                <h2 className="font-semibold text-slate-800">Invoices <span className="text-slate-400 font-medium">67</span></h2>
+                <h2 className="font-semibold text-white">Invoices <span className="text-slate-400 font-medium">67</span></h2>
             </header>
             <div>
 
                 {/* Table */}
-                <div className="overflow-x-auto">
+                <div className="overflow-x-auto bg-[#1c1b1f]">
                     <table className="table-auto w-full">
                         {/* Table header */}
-                        <thead className="text-xs font-semibold uppercase text-slate-500 bg-slate-50 border-t border-b border-slate-200">
+                        <thead className="text-xs font-semibold uppercase text-white bg-[#1c1b1f] border-t border-b border-slate-200">
                             <tr>
                                 <th className="px-2 first:pl-5 last:pr-5 py-3 whitespace-nowrap w-px">
                                     <div className="flex items-center">
@@ -188,7 +188,7 @@ function DeliveryTable({
                             </tr>
                         </thead>
                         {/* Table body */}
-                        <tbody className="text-sm divide-y divide-slate-200">
+                        <tbody className="text-sm divide-y divide-slate-200 text-white">
                             {
                                 list.map(invoice => {
                                     return (

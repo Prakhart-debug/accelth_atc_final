@@ -4,7 +4,7 @@ import { Link } from 'react-router-dom';
 
 function UpcomingOrdersCards(props) {
     return (
-        <div className="col-span-full sm:col-span-6 xl:col-span-3 bg-white shadow-lg rounded-sm border border-slate-200">
+        <div className="col-span-full sm:col-span-6 xl:col-span-3 bg-[#282828] shadow-lg rounded-xl">
             <div className="flex flex-col h-full">
                 {/* Card top */}
                 <div className="grow p-5">
@@ -36,15 +36,15 @@ function UpcomingOrdersCards(props) {
                         </div> */}
                         <div className="text-center">
                             <Link className="inline-flex text-slate-800 hover:text-slate-900" to={props.link}>
-                                <h2 className="text-xl leading-snug justify-center font-semibold">{props.name}</h2>
+                                <h2 className="text-xl text-white leading-snug justify-center font-semibold">{props.name}</h2>
                             </Link>
                         </div>
                         <div className="flex justify-center items-center text-red-600">
                             {/* <svg className="w-4 h-4 fill-current object-fill shrink-0 mr-2 " viewBox="0 0 16 16">
                                 <path d="M10,0C4.5,0,0,4.5,0,10c0,5.5,10,22,10,22s10-16.5,10-22C20,4.5,15.5,0,10,0z M10,13.5c-1.9,0-3.5-1.6-3.5-3.5S8.1,6.5,10,6.5s3.5,1.6,3.5,3.5S11.9,13.5,10,13.5z" />
                             </svg > */}
-                            <span>{props.location}</span></div>
-                        <div className="flex justify-center items-center text-emerald-600">
+                            <span className='text-xs'>{props.location}</span></div>
+                        <div className="flex justify-center items-center text-[#00ffff]">
                             <span>
                                 {props.order}
                             </span>
@@ -52,22 +52,25 @@ function UpcomingOrdersCards(props) {
                     </header>
                     {/* Bio */}
                     <div className="text-center mt-2">
-                        <div className="text-sm">{props.weight}</div>
-                        <div className="text-sm">{props.dimension}</div>
+                        <div className="text-sm text-white">{props.weight}</div>
+                        <div className="text-sm text-white">{props.dimension}</div>
                     </div>
                 </div>
                 {/* Card footer */}
-                <div className="border-t border-slate-200">
+                <div>
                 {/* <Link to="/createmission" button className="btn bg-indigo-500 hover:bg-indigo-600 text-white">
                     <svg className="w-4 h-4 fill-current shrink-0 mr-2" viewBox="0 0 16 16">
                         <path d="M8 0C3.6 0 0 3.1 0 7s3.6 7 8 7h.6l5.4 2v-4.4c1.2-1.2 2-2.8 2-4.6 0-3.9-3.6-7-8-7zm4 10.8v2.3L8.9 12H8c-3.3 0-6-2.2-6-5s2.7-5 6-5 6 2.2 6 5c0 2.2-2 3.8-2 3.8z" />
                     </svg>
                   <span className="hidden xs:block ml-2">Create Mission</span>
                 </Link> */}
-                    <Link to="/createmission" className="block text-center text-sm text-indigo-500 hover:text-indigo-600 font-medium px-3 py-4">
+                    <Link to="/createmission" className="block text-center  bg-[#00ffff] text-sm text-black rounded-xl hover:text-gray-900 font-medium px-3 py-4">
                         <div className="flex items-center justify-center">
-                            <svg className="w-4 h-4 fill-current shrink-0 mr-2" viewBox="0 0 16 16">
-                                <path d="M8 0C3.6 0 0 3.1 0 7s3.6 7 8 7h.6l5.4 2v-4.4c1.2-1.2 2-2.8 2-4.6 0-3.9-3.6-7-8-7zm4 10.8v2.3L8.9 12H8c-3.3 0-6-2.2-6-5s2.7-5 6-5 6 2.2 6 5c0 2.2-2 3.8-2 3.8z" />
+                            <svg
+                                className="w-4 h-4 fill-current text-black opacity-50 shrink-0 mr-2"
+                                viewBox="0 0 16 16"
+                            >
+                                <path d="M15 7H9V1c0-.6-.4-1-1-1S7 .4 7 1v6H1c-.6 0-1 .4-1 1s.4 1 1 1h6v6c0 .6.4 1 1 1s1-.4 1-1V9h6c.6 0 1-.4 1-1s-.4-1-1-1z" />
                             </svg>
                             <span> Create Mission </span>
                         </div> 

@@ -221,4 +221,4 @@ function BillingPanel() {
   );
 }
 
-export default BillingPanel;
+export default BillingPanel;

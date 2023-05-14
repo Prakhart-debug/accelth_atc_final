@@ -10,6 +10,7 @@ import YourDronesRight from "../partials/your drones/YourDronesRight";
 function YourDrones() {
   const [sidebarOpen, setSidebarOpen] = useState(false);
   const [settingsModalOpen, setSettingsModalOpen] = useState(false);
+  const [adddroneModalOpen, setAddDroneModalOpen] = useState(false);
 
   return (
     <div className="flex h-screen overflow-hidden">
@@ -26,10 +27,16 @@ function YourDrones() {
             <YourDronesLeft
               settingsModalOpen={settingsModalOpen}
               setSettingsModalOpen={setSettingsModalOpen}
+
+              adddroneModalOpen={adddroneModalOpen}
+              setAddDroneModalOpen={setAddDroneModalOpen}              
             />
             <YourDronesRight
               settingsModalOpen={settingsModalOpen}
               setSettingsModalOpen={setSettingsModalOpen}
+
+              adddroneModalOpen={adddroneModalOpen}
+              setAddDroneModalOpen={setAddDroneModalOpen}
             />
             {/* <SettingsModal
               settingsModalOpen={settingsModalOpen}

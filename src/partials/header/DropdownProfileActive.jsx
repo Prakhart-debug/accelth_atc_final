@@ -64,7 +64,7 @@ function DropdownProfileActive({ align }) {
           alt="User"
         />
         <div className="flex items-center truncate">
-          <span className="truncate ml-2 text-sm font-medium group-hover:text-slate-800">
+          <span className="truncate ml-2 text-white text-sm font-medium group-hover:text-slate-800">
             AirBound Inc.
           </span>
           <svg

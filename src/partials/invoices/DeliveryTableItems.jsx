@@ -65,7 +65,7 @@ function DeliveryTableItems(props) {
                 <div className={`inline-flex font-medium rounded-full text-center px-2.5 py-0.5 ${statusColor(props.status)}`}>{props.status}</div>
             </td >
             <td className="px-2 first:pl-5 last:pr-5 py-3 whitespace-nowrap">
-                <div className="font-medium text-slate-800">{props.customer}</div>
+                <div className="font-medium text-white">{props.customer}</div>
             </td>
             <td className="px-2 first:pl-5 last:pr-5 py-3 whitespace-nowrap">
                 <div>{props.issueddate}</div>

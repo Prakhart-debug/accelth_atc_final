@@ -270,4 +270,4 @@ function PlansPanel() {
   );
 }
 
-export default PlansPanel;
+export default PlansPanel;

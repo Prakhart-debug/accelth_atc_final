@@ -9,7 +9,7 @@ function Header({ sidebarOpen, setSidebarOpen }) {
   const [searchModalOpen, setSearchModalOpen] = useState(false);
 
   return (
-    <header className="sticky top-0 bg-white border-b border-slate-200 z-30">
+    <header className="sticky top-0 bg-[#1c1b1f] border-b  z-30">
       <div className="px-4 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between h-16 -mb-px">
           {/* Header: Left side */}
@@ -41,7 +41,7 @@ function Header({ sidebarOpen, setSidebarOpen }) {
           <div className="flex items-center space-x-3">
             <div>
               <button
-                className={`w-8 h-8 flex items-center justify-center bg-slate-100 hover:bg-slate-200 transition duration-150 rounded-full ml-3 ${
+                className={`w-8 h-8 flex items-center justify-center bg-[#1c1b1f] hover:bg-black-500 transition duration-150 rounded-full ml-3 ${
                   searchModalOpen && "bg-slate-200"
                 }`}
                 onClick={(e) => {
@@ -51,20 +51,7 @@ function Header({ sidebarOpen, setSidebarOpen }) {
                 aria-controls="search-modal"
               >
                 <span className="sr-only">Search</span>
-                <svg
-                  className="w-4 h-4"
-                  viewBox="0 0 16 16"
-                  xmlns="http://www.w3.org/2000/svg"
-                >
-                  <path
-                    className="fill-current text-slate-500"
-                    d="M7 14c-3.86 0-7-3.14-7-7s3.14-7 7-7 7 3.14 7 7-3.14 7-7 7zM7 2C4.243 2 2 4.243 2 7s2.243 5 5 5 5-2.243 5-5-2.243-5-5-5z"
-                  />
-                  <path
-                    className="fill-current text-slate-400"
-                    d="M15.707 14.293L13.314 11.9a8.019 8.019 0 01-1.414 1.414l2.393 2.393a.997.997 0 001.414 0 .999.999 0 000-1.414z"
-                  />
-                </svg>
+                <svg width="24px" height="24px" viewBox="0 -0.5 21 21" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" fill="#ffffff" stroke="#ffffff"><g id="SVGRepo_bgCarrier" stroke-width="0"></g><g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g><g id="SVGRepo_iconCarrier"> <title>search_left [#1504]</title> <desc>Created with Sketch.</desc> <defs> </defs> <g id="Page-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd"> <g id="Dribbble-Light-Preview" transform="translate(-299.000000, -280.000000)" fill="#ffffff"> <g id="icons" transform="translate(56.000000, 160.000000)"> <path d="M264,138.586 L262.5153,140 L258.06015,135.758 L259.54485,134.343 L264,138.586 Z M251.4,134 C247.9266,134 245.1,131.309 245.1,128 C245.1,124.692 247.9266,122 251.4,122 C254.8734,122 257.7,124.692 257.7,128 C257.7,131.309 254.8734,134 251.4,134 L251.4,134 Z M251.4,120 C246.7611,120 243,123.582 243,128 C243,132.418 246.7611,136 251.4,136 C256.0389,136 259.8,132.418 259.8,128 C259.8,123.582 256.0389,120 251.4,120 L251.4,120 Z" id="search_left-[#1504]"> </path> </g> </g> </g> </g></svg>
               </button>
               <SearchModal
                 id="search-modal"
@@ -74,7 +61,7 @@ function Header({ sidebarOpen, setSidebarOpen }) {
               />
             </div>
             <Link
-              className="btn bg-indigo-500 hover:bg-indigo-600 text-white ml-auto"
+              className="btn bg-[#00ffff] text-black ml-auto"
               to="/Maps"
             >
               Next Step

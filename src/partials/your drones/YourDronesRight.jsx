@@ -2,12 +2,15 @@ import React from "react";
 import "../../css/maps.css";
 import { GoogleMap, LoadScript } from "@react-google-maps/api";
 import SettingsModal from "./SettingsModal";
+import AddDroneModal from "./AddDroneModal";
 
 function YourDronesRight({
   profileSidebarOpen,
   setProfileSidebarOpen,
   settingsModalOpen,
   setSettingsModalOpen,
+  adddroneModalOpen,
+  setAddDroneModalOpen,
 }) {
   return (
     <div
@@ -42,6 +45,10 @@ function YourDronesRight({
         <SettingsModal
           settingsModalOpen={settingsModalOpen}
           setSettingsModalOpen={setSettingsModalOpen}
+        />
+        <AddDroneModal
+          adddroneModalOpen={adddroneModalOpen}
+          setAddDroneModalOpen={setAddDroneModalOpen}
         />
         {/* </div> */}
       </main>
