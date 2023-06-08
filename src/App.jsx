@@ -105,7 +105,7 @@ function App() {
         <Routes>
           <Route exact path="/Dashboard" element={<DroneFeed />} />
           <Route path="/analytics" element={<Analytics />} />
-          <Route path="/DroneFeed/fintech" element={<Fintech />} />
+          <Route path="/fintech" element={<Fintech />} />
           <Route path="/ecommerce/customers" element={<Customers />} />
           <Route path="/ecommerce/orders" element={<Orders />} />
           <Route path="/ecommerce/invoices" element={<Invoices />} />

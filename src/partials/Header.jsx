@@ -64,7 +64,7 @@ function Header({ sidebarOpen, setSidebarOpen }) {
               className="btn bg-[#00ffff] text-black ml-auto"
               to="/Maps"
             >
-              Next Step
+              Maps
               <span className="text-indigo-500 hover:text-indigo-600">
                 ....{" "}
               </span>

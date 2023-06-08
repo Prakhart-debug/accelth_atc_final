@@ -973,7 +973,7 @@ function Sidebar({ sidebarOpen, setSidebarOpen }) {
                           <li className="mb-1 last:mb-0">
                             <NavLink
                               end
-                              to="/dronefeed/analytics"
+                              to="/analytics"
                               className={({ isActive }) =>
                                 "block transition duration-150 truncate " +
                                 (isActive
@@ -989,7 +989,7 @@ function Sidebar({ sidebarOpen, setSidebarOpen }) {
                           <li className="mb-1 last:mb-0">
                             <NavLink
                               end
-                              to="/dronefeed/fintech"
+                              to="/fintech"
                               className={({ isActive }) =>
                                 "block transition duration-150 truncate " +
                                 (isActive
