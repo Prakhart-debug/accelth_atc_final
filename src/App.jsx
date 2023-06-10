@@ -38,7 +38,7 @@ import Messages from "./pages/Messages";
 import TasksKanban from "./pages/tasks/TasksKanban";
 import TasksList from "./pages/tasks/TasksList";
 import Inbox from "./pages/Inbox";
-import Calendar from "./pages/Calendar";
+// import Calendar from "./pages/Calendar";
 import Scribe from "./pages/Scribe";
 import NewScribe from "./pages/NewScribe";
 import Diagnosis from "./pages/Diagnosis";
@@ -139,7 +139,7 @@ function App() {
           <Route path="/tasks/kanban" element={<TasksKanban />} />
           <Route path="/tasks/list" element={<TasksList />} />
           <Route path="/inbox" element={<Inbox />} />
-          <Route path="/calendar" element={<Calendar />} />
+          {/* <Route path="/calendar" element={<Calendar />} /> */}
           <Route path="/scribe" element={<Scribe />} />
           <Route path="/newscribe" element={<NewScribe />} />
           <Route path="/diagnosis" element={<Diagnosis />} />
